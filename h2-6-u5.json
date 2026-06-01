@@ -1,0 +1,1579 @@
+{
+    "units": {
+        "m1-6-u5": {
+            "title": "Lesson 5",
+            "vocab": [
+                {
+                    "id": "m1-6-u5-v001",
+                    "word": "senior high school",
+                    "part_of_speech": "名",
+                    "chinese": "高中",
+                    "sentence": "He is a senior high school student.",
+                    "sentence_chinese": "他是一名高中生。"
+                },
+                {
+                    "id": "m1-6-u5-v002",
+                    "word": "tug of war",
+                    "part_of_speech": "名",
+                    "chinese": "拔河",
+                    "sentence": "We won the tug of war.",
+                    "sentence_chinese": "我們贏了拔河比賽。"
+                },
+                {
+                    "id": "m1-6-u5-v003",
+                    "word": "reporter",
+                    "part_of_speech": "名",
+                    "chinese": "記者",
+                    "sentence": "The reporter is asking questions.",
+                    "sentence_chinese": "那位記者正在發問。"
+                },
+                {
+                    "id": "m1-6-u5-v004",
+                    "word": "ask",
+                    "part_of_speech": "動",
+                    "chinese": "詢問",
+                    "sentence": "Can I ask you a question?",
+                    "sentence_chinese": "我可以問你一個問題嗎？"
+                },
+                {
+                    "id": "m1-6-u5-v005",
+                    "word": "question",
+                    "part_of_speech": "名",
+                    "chinese": "問題",
+                    "sentence": "That is a good question.",
+                    "sentence_chinese": "那是個好問題。"
+                },
+                {
+                    "id": "m1-6-u5-v006",
+                    "word": "another",
+                    "part_of_speech": "形",
+                    "chinese": "另一個的",
+                    "sentence": "I need another pen.",
+                    "sentence_chinese": "我需要另一枝筆。"
+                },
+                {
+                    "id": "m1-6-u5-v007",
+                    "word": "win",
+                    "part_of_speech": "名",
+                    "chinese": "勝利",
+                    "sentence": "They want to win the game.",
+                    "sentence_chinese": "他們想要贏得比賽。"
+                },
+                {
+                    "id": "m1-6-u5-v008",
+                    "word": "often",
+                    "part_of_speech": "副",
+                    "chinese": "時常",
+                    "sentence": "I often read books at night.",
+                    "sentence_chinese": "我時常在晚上看書。"
+                },
+                {
+                    "id": "m1-6-u5-v009",
+                    "word": "train",
+                    "part_of_speech": "動",
+                    "chinese": "訓練",
+                    "sentence": "Athletes train every day.",
+                    "sentence_chinese": "運動員每天訓練。"
+                },
+                {
+                    "id": "m1-6-u5-v010",
+                    "word": "twice",
+                    "part_of_speech": "副",
+                    "chinese": "兩次",
+                    "sentence": "I brush my teeth twice a day.",
+                    "sentence_chinese": "我每天刷牙兩次。"
+                },
+                {
+                    "id": "m1-6-u5-v011",
+                    "word": "each",
+                    "part_of_speech": "形",
+                    "chinese": "每一個",
+                    "sentence": "Each student has a book.",
+                    "sentence_chinese": "每個學生都有一本書。"
+                },
+                {
+                    "id": "m1-6-u5-v012",
+                    "word": "homework",
+                    "part_of_speech": "名",
+                    "chinese": "作業",
+                    "sentence": "Did you finish your homework?",
+                    "sentence_chinese": "你完成作業了嗎？"
+                },
+                {
+                    "id": "m1-6-u5-v013",
+                    "word": "Hard work pays off.",
+                    "part_of_speech": "句",
+                    "chinese": "努力就會有收穫。",
+                    "sentence": "Hard work pays off in the end.",
+                    "sentence_chinese": "努力最終會有收穫的。"
+                },
+                {
+                    "id": "m1-6-u5-v014",
+                    "word": "never",
+                    "part_of_speech": "副",
+                    "chinese": "從不；未曾",
+                    "sentence": "She never goes to bed late.",
+                    "sentence_chinese": "她從不晚睡。"
+                },
+                {
+                    "id": "m1-6-u5-v015",
+                    "word": "seldom",
+                    "part_of_speech": "副",
+                    "chinese": "很少",
+                    "sentence": "He seldom eats fast food.",
+                    "sentence_chinese": "他很少吃速食。"
+                },
+                {
+                    "id": "m1-6-u5-v016",
+                    "word": "sometimes",
+                    "part_of_speech": "副",
+                    "chinese": "有時候",
+                    "sentence": "Sometimes we play baseball.",
+                    "sentence_chinese": "有時候我們會打棒球。"
+                },
+                {
+                    "id": "m1-6-u5-v017",
+                    "word": "usually",
+                    "part_of_speech": "副",
+                    "chinese": "通常",
+                    "sentence": "I usually get up early.",
+                    "sentence_chinese": "我通常很早起床。"
+                },
+                {
+                    "id": "m1-6-u5-v018",
+                    "word": "always",
+                    "part_of_speech": "副",
+                    "chinese": "總是；永遠",
+                    "sentence": "The sun always rises in the east.",
+                    "sentence_chinese": "太陽總是從東方升起。"
+                },
+                {
+                    "id": "m1-6-u5-v019",
+                    "word": "on time",
+                    "part_of_speech": "片",
+                    "chinese": "準時",
+                    "sentence": "Mr. Wu is always on time.",
+                    "sentence_chinese": "吳先生總是準時。"
+                },
+                {
+                    "id": "m1-6-u5-v020",
+                    "word": "once",
+                    "part_of_speech": "副",
+                    "chinese": "一次；曾經",
+                    "sentence": "I visit my grandparents once a week.",
+                    "sentence_chinese": "我每週拜訪祖父母一次。"
+                },
+                {
+                    "id": "m1-6-u5-v021",
+                    "word": "life",
+                    "part_of_speech": "名",
+                    "chinese": "生活；人生",
+                    "sentence": "She has a happy life.",
+                    "sentence_chinese": "她有著快樂的生活。"
+                },
+                {
+                    "id": "m1-6-u5-v022",
+                    "word": "athlete",
+                    "part_of_speech": "名",
+                    "chinese": "運動員",
+                    "sentence": "He is a great athlete.",
+                    "sentence_chinese": "他是位偉大的運動員。"
+                },
+                {
+                    "id": "m1-6-u5-v023",
+                    "word": "early",
+                    "part_of_speech": "形",
+                    "chinese": "早的",
+                    "sentence": "It is too early to leave.",
+                    "sentence_chinese": "現在離開太早了。"
+                },
+                {
+                    "id": "m1-6-u5-v024",
+                    "word": "swim",
+                    "part_of_speech": "動",
+                    "chinese": "游泳",
+                    "sentence": "I like to swim in the pool.",
+                    "sentence_chinese": "我喜歡在泳池裡游泳。"
+                },
+                {
+                    "id": "m1-6-u5-v025",
+                    "word": "jump rope",
+                    "part_of_speech": "片",
+                    "chinese": "跳繩",
+                    "sentence": "The boys are jumping rope.",
+                    "sentence_chinese": "男孩們正在跳繩。"
+                },
+                {
+                    "id": "m1-6-u5-v026",
+                    "word": "get hurt",
+                    "part_of_speech": "片",
+                    "chinese": "受傷",
+                    "sentence": "Be careful. Don't get hurt.",
+                    "sentence_chinese": "小心。別受傷了。"
+                },
+                {
+                    "id": "m1-6-u5-v027",
+                    "word": "during",
+                    "part_of_speech": "介",
+                    "chinese": "在…期間",
+                    "sentence": "We can't use phones during the class.",
+                    "sentence_chinese": "我們上課期間不能使用手機。"
+                },
+                {
+                    "id": "m1-6-u5-v028",
+                    "word": "sick",
+                    "part_of_speech": "形",
+                    "chinese": "生病的",
+                    "sentence": "He stayed home because he was sick.",
+                    "sentence_chinese": "他因為生病而待在家。"
+                },
+                {
+                    "id": "m1-6-u5-v029",
+                    "word": "stop",
+                    "part_of_speech": "動",
+                    "chinese": "停止",
+                    "sentence": "Please stop talking.",
+                    "sentence_chinese": "請停止說話。"
+                },
+                {
+                    "id": "m1-6-u5-v030",
+                    "word": "sport",
+                    "part_of_speech": "名",
+                    "chinese": "運動",
+                    "sentence": "Basketball is my favorite sport.",
+                    "sentence_chinese": "籃球是我最喜歡的運動。"
+                },
+                {
+                    "id": "m1-6-u5-v031",
+                    "word": "care",
+                    "part_of_speech": "動",
+                    "chinese": "在乎；關心",
+                    "sentence": "They care about the environment.",
+                    "sentence_chinese": "他們關心環境。"
+                },
+                {
+                    "id": "m1-6-u5-v032",
+                    "word": "trophy",
+                    "part_of_speech": "名",
+                    "chinese": "獎盃",
+                    "sentence": "The winner gets a golden trophy.",
+                    "sentence_chinese": "贏家會獲得一個金獎盃。"
+                },
+                {
+                    "id": "m1-6-u5-v033",
+                    "word": "notice",
+                    "part_of_speech": "動",
+                    "chinese": "注意到",
+                    "sentence": "Did you notice the sign?",
+                    "sentence_chinese": "你有注意到那個標誌嗎？"
+                },
+                {
+                    "id": "m1-6-u5-v034",
+                    "word": "effort",
+                    "part_of_speech": "名",
+                    "chinese": "努力",
+                    "sentence": "It takes effort to succeed.",
+                    "sentence_chinese": "成功需要努力。"
+                }
+            ],
+            "phrases": [
+                {
+                    "id": "m1-6-u5-p001",
+                    "phrase": "on... team",
+                    "chinese": "在…隊",
+                    "sentence": "Arthur is on the swimming team.",
+                    "sentence_chinese": "Arthur在游泳隊。"
+                },
+                {
+                    "id": "m1-6-u5-p002",
+                    "phrase": "人/事物 + rock(s)",
+                    "chinese": "人/事物很棒/超強",
+                    "sentence": "You win again! You guys rock!",
+                    "sentence_chinese": "你們又贏了。你們好厲害呀！"
+                },
+                {
+                    "id": "m1-6-u5-p003",
+                    "phrase": "how often",
+                    "chinese": "多常；多久一次",
+                    "sentence": "David: How often do you swim? John: Every day.",
+                    "sentence_chinese": "你多常游泳？ 每天。"
+                },
+                {
+                    "id": "m1-6-u5-p004",
+                    "phrase": "on weekends",
+                    "chinese": "每/在週末",
+                    "sentence": "The old man plays sports in the park on weekends.",
+                    "sentence_chinese": "那位老人每週末在公園運動。"
+                },
+                {
+                    "id": "m1-6-u5-p005",
+                    "phrase": "for + 一段時間",
+                    "chinese": "…（時間）之久",
+                    "sentence": "You can stay at my home for a week.",
+                    "sentence_chinese": "你可以住在我家一星期。"
+                },
+                {
+                    "id": "m1-6-u5-p006",
+                    "phrase": "at night = in the night",
+                    "chinese": "在晚上",
+                    "sentence": "I never go out at night.",
+                    "sentence_chinese": "我在晚上從不外出。"
+                },
+                {
+                    "id": "m1-6-u5-p007",
+                    "phrase": "pay off",
+                    "chinese": "獲得回報；清償",
+                    "sentence": "Her effort can pay off.",
+                    "sentence_chinese": "她的努力能得到回報。"
+                },
+                {
+                    "id": "m1-6-u5-p008",
+                    "phrase": "thank you for + 名/V-ing",
+                    "chinese": "為了…而感謝",
+                    "sentence": "Thank you for your help.",
+                    "sentence_chinese": "謝謝你的幫忙。"
+                },
+                {
+                    "id": "m1-6-u5-p009",
+                    "phrase": "No problem.",
+                    "chinese": "不客氣。；沒問題。",
+                    "sentence": "Andy: Thank you a lot. Sam: No problem.",
+                    "sentence_chinese": "非常感謝。 不客氣。"
+                },
+                {
+                    "id": "m1-6-u5-p010",
+                    "phrase": "on time",
+                    "chinese": "準時",
+                    "sentence": "Mr. Wu is always on time.",
+                    "sentence_chinese": "吳先生總是準時。"
+                },
+                {
+                    "id": "m1-6-u5-p011",
+                    "phrase": "from early morning to late evening",
+                    "chinese": "從清晨到夜晚",
+                    "sentence": "My father works hard from early morning to late evening.",
+                    "sentence_chinese": "我爸爸從清晨到夜晚都努力工作。"
+                },
+                {
+                    "id": "m1-6-u5-p012",
+                    "phrase": "some..., and others...",
+                    "chinese": "有/一些…，其餘那些…",
+                    "sentence": "Some are doctors, and others are teachers.",
+                    "sentence_chinese": "有些是醫生，其餘那些是老師。"
+                },
+                {
+                    "id": "m1-6-u5-p013",
+                    "phrase": "jump rope",
+                    "chinese": "跳繩",
+                    "sentence": "The boys are jumping rope.",
+                    "sentence_chinese": "男孩們正在跳繩。"
+                },
+                {
+                    "id": "m1-6-u5-p014",
+                    "phrase": "get / be動詞 + hurt",
+                    "chinese": "受傷",
+                    "sentence": "Be careful. Don't get hurt.",
+                    "sentence_chinese": "小心。別受傷了。"
+                },
+                {
+                    "id": "m1-6-u5-p015",
+                    "phrase": "give up",
+                    "chinese": "放棄",
+                    "sentence": "Never give up.",
+                    "sentence_chinese": "絕不要放棄。"
+                },
+                {
+                    "id": "m1-6-u5-p016",
+                    "phrase": "be動詞 / get sick",
+                    "chinese": "生病",
+                    "sentence": "Sally: Are you sick? Tina: No. I'm OK.",
+                    "sentence_chinese": "妳生病了嗎？ 不。我很好。"
+                },
+                {
+                    "id": "m1-6-u5-p017",
+                    "phrase": "the next day",
+                    "chinese": "隔天",
+                    "sentence": "The next day, he gets up early.",
+                    "sentence_chinese": "隔天，他早早起床。"
+                },
+                {
+                    "id": "m1-6-u5-p018",
+                    "phrase": "care about + 名/代名",
+                    "chinese": "關心；在乎…",
+                    "sentence": "My grandfather cares about our health.",
+                    "sentence_chinese": "我祖父關心我們的健康。"
+                },
+                {
+                    "id": "m1-6-u5-p019",
+                    "phrase": "cheer for...",
+                    "chinese": "為…歡呼/喝采",
+                    "sentence": "Let's cheer for their winning.",
+                    "sentence_chinese": "咱們為他們的勝利喝采。"
+                }
+            ],
+            "grammar": {
+                "tips": [
+                    {
+                        "label": "Tip 1",
+                        "text": "頻率副詞位置口訣：放在「be 動詞之後，一般動詞之前，助動詞與本動詞之間」。"
+                    },
+                    {
+                        "label": "Tip 2",
+                        "text": "詢問頻率句型：How often + do/does + 主詞 + 原形動詞...? 用來詢問動作發生的頻率（多常 / 多久一次）。"
+                    },
+                    {
+                        "label": "Tip 3",
+                        "text": "表達頻率的寫法：先寫「次數」，再寫「時間」（例：twice a week）；或是用 every + 時間（例：every month）。"
+                    }
+                ],
+                "notes": [
+                    {
+                        "title": "規則 1：頻率副詞的種類與程度",
+                        "rule": "always > usually > often > sometimes > seldom > never",
+                        "description": "always (總是 100%) > usually (通常 90%) > often (時常 70%) > sometimes (有時 50%) > seldom (很少 20%) > never (從不 0%)",
+                        "examples": []
+                    },
+                    {
+                        "title": "規則 2：頻率副詞的位置",
+                        "rule": "be 動詞之後 / 一般動詞之前 / 助動詞與本動詞之間 / 簡答句",
+                        "description": "依據動詞屬性決定頻率副詞的擺放位置。",
+                        "examples": [
+                            "The athlete is always on time. (那位運動員總是準時。)",
+                            "He often swims in the morning. (他時常在早上游泳。)",
+                            "Do you sometimes jump rope? (你有時候會跳繩嗎？)",
+                            "Yes, I usually do. / No, he never is."
+                        ]
+                    },
+                    {
+                        "title": "規則 3：seldom 與 never 的絕對禁忌",
+                        "rule": "不可與否定詞連用",
+                        "description": "seldom 與 never 本身已帶有否定含意，因此絕對不可再與 not 或否定助動詞 (don't/doesn't) 連用。",
+                        "examples": [
+                            "錯誤示範：He doesn't never give up.",
+                            "正確寫法：He never gives up. (他從不放棄。)"
+                        ]
+                    },
+                    {
+                        "title": "規則 4：How often 的常見回答",
+                        "rule": "次數 + 時間 / every 的用法",
+                        "description": "回答 How often 時常使用的時間頻率表達方式。",
+                        "examples": [
+                            "once a day (一天一次), twice a week (一週兩次)",
+                            "every month (每個月), every two weeks (每兩週/每隔一週)"
+                        ]
+                    }
+                ],
+                "quiz": [
+                    {
+                        "id": "m1-6-u5-q001",
+                        "question": "The great athlete _____ late for his training. He is always on time.",
+                        "options": [
+                            "never is",
+                            "is never",
+                            "seldom is",
+                            "is seldom"
+                        ],
+                        "answer": "is never",
+                        "answer_index": 1,
+                        "hint": "\"late\" 是形容詞，搭配 be 動詞。頻率副詞 \"never\" 必須放在 be 動詞「之後」。後句提到他總是準時，可知他「從不」遲到。"
+                    },
+                    {
+                        "id": "m1-6-u5-q002",
+                        "question": "We are on the tug of war team, and we _____ the game.",
+                        "options": [
+                            "win usually",
+                            "usually wins",
+                            "usually win",
+                            "are usually win"
+                        ],
+                        "answer": "usually win",
+                        "answer_index": 2,
+                        "hint": "\"win\" 是一般動詞，頻率副詞 \"usually\" 應放在一般動詞「之前」。主詞為 We，動詞維持原形。"
+                    },
+                    {
+                        "id": "m1-6-u5-q003",
+                        "question": "A: _____ do you practice swimming? B: Every day.",
+                        "options": [
+                            "How much",
+                            "How long",
+                            "How many times",
+                            "How often"
+                        ],
+                        "answer": "How often",
+                        "answer_index": 3,
+                        "hint": "根據回答 \"Every day\" (每天) 可知，此題在詢問動作的「頻率」，必須使用 \"How often\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q004",
+                        "question": "The reporter _____ questions during the game.",
+                        "options": [
+                            "asks sometimes",
+                            "sometimes asks",
+                            "ask sometimes",
+                            "sometimes ask"
+                        ],
+                        "answer": "sometimes asks",
+                        "answer_index": 1,
+                        "hint": "頻率副詞 \"sometimes\" 放在一般動詞 \"asks\" 之前。主詞為第三人稱單數，動詞需加 s。"
+                    },
+                    {
+                        "id": "m1-6-u5-q005",
+                        "question": "A: Does your brother _____ jump rope at night? B: Yes, he _____.",
+                        "options": [
+                            "often ; does often",
+                            "often ; usually does",
+                            "usually ; usually do",
+                            "sometimes ; sometimes is"
+                        ],
+                        "answer": "often ; usually does",
+                        "answer_index": 1,
+                        "hint": "前半句 \"jump rope\" 為一般動詞，頻率副詞放其前；後半段為簡答句，頻率副詞必須放在助動詞 \"does\" 之前。"
+                    },
+                    {
+                        "id": "m1-6-u5-q006",
+                        "question": "My sister is seldom sick. = My sister _____ sick very often.",
+                        "options": [
+                            "is never",
+                            "never is",
+                            "isn't",
+                            "doesn't"
+                        ],
+                        "answer": "isn't",
+                        "answer_index": 2,
+                        "hint": "\"seldom\" (很少) 帶有否定意味。等於「不常生病」；sick 是形容詞，搭配 be 動詞的否定 \"isn't\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q007",
+                        "question": "He trains hard from early morning to late evening. He _____ stops.",
+                        "options": [
+                            "usually",
+                            "often",
+                            "seldom",
+                            "always"
+                        ],
+                        "answer": "seldom",
+                        "answer_index": 2,
+                        "hint": "根據前句「他從早到晚努力訓練」，推論他「很少」停止，故選帶有否定意味的 \"seldom\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q008",
+                        "question": "Do they care about the environment? B: No, they _____.",
+                        "options": [
+                            "don't never",
+                            "never do",
+                            "do never",
+                            "never don't"
+                        ],
+                        "answer": "never do",
+                        "answer_index": 1,
+                        "hint": "簡答句中，頻率副詞 \"never\" 需放在助動詞 \"do\" 之前。且 never 本身已是否定詞，不可再與 don't 連用。"
+                    },
+                    {
+                        "id": "m1-6-u5-q009",
+                        "question": "I visit my grandparents in Tainan _____ a month.",
+                        "options": [
+                            "two times",
+                            "twice",
+                            "second",
+                            "twice times"
+                        ],
+                        "answer": "twice",
+                        "answer_index": 1,
+                        "hint": "表達「兩次」有專用單字 \"twice\"，寫法為「次數 + 時間」，即 twice a month。"
+                    },
+                    {
+                        "id": "m1-6-u5-q010",
+                        "question": "Mr. Wu _____ gets hurt during the games because he is very careful.",
+                        "options": [
+                            "seldom",
+                            "always",
+                            "often",
+                            "usually"
+                        ],
+                        "answer": "seldom",
+                        "answer_index": 0,
+                        "hint": "後句說他非常小心，因此推論他在比賽期間「很少」受傷 (seldom gets hurt)。"
+                    },
+                    {
+                        "id": "m1-6-u5-q011",
+                        "question": "We _____ cheer for our school team on weekends. We never miss a game!",
+                        "options": [
+                            "never",
+                            "sometimes",
+                            "seldom",
+                            "always"
+                        ],
+                        "answer": "always",
+                        "answer_index": 3,
+                        "hint": "後句提到「我們從不錯過任何一場比賽」，代表他們「總是」(always) 會為校隊歡呼。"
+                    },
+                    {
+                        "id": "m1-6-u5-q012",
+                        "question": "A: How often do you get sick? B: _____. I exercise every day.",
+                        "options": [
+                            "Once",
+                            "Sometimes",
+                            "Never",
+                            "Usually"
+                        ],
+                        "answer": "Never",
+                        "answer_index": 2,
+                        "hint": "回答者說每天運動，由此判斷生病的頻率極低，故選 \"Never\" (從不)。"
+                    },
+                    {
+                        "id": "m1-6-u5-q013",
+                        "question": "The senior high school students _____ their homework on time.",
+                        "options": [
+                            "always finishes",
+                            "finish always",
+                            "always finish",
+                            "are always finish"
+                        ],
+                        "answer": "always finish",
+                        "answer_index": 2,
+                        "hint": "主詞 \"students\" 為複數，動詞用原形。頻率副詞 \"always\" 放在一般動詞 \"finish\" 之前。"
+                    },
+                    {
+                        "id": "m1-6-u5-q014",
+                        "question": "A: How often does the swimming team train? B: They train _____ two weeks.",
+                        "options": [
+                            "every",
+                            "in",
+                            "on",
+                            "for"
+                        ],
+                        "answer": "every",
+                        "answer_index": 0,
+                        "hint": "表達「每兩週」的寫法為 \"every + 數字 + 複數名詞\"，即 \"every two weeks\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q015",
+                        "question": "A: Are you _____ tired after the tug of war? B: Yes, sometimes.",
+                        "options": [
+                            "often",
+                            "seldom",
+                            "never",
+                            "be"
+                        ],
+                        "answer": "often",
+                        "answer_index": 0,
+                        "hint": "tired 是形容詞，搭配 be 動詞。頻率副詞放在 be 動詞之後，主詞之後，詢問「你時常覺得累嗎？」。"
+                    },
+                    {
+                        "id": "m1-6-u5-q016",
+                        "question": "Does the coach _____ ask you another question?",
+                        "options": [
+                            "never",
+                            "seldom",
+                            "doesn't",
+                            "sometimes"
+                        ],
+                        "answer": "sometimes",
+                        "answer_index": 3,
+                        "hint": "疑問句中，頻率副詞 \"sometimes\" 放在主詞與一般動詞 \"ask\" 之間。"
+                    },
+                    {
+                        "id": "m1-6-u5-q017",
+                        "question": "A: Does your brother win the trophy? B: No, he _____.",
+                        "options": [
+                            "seldom does",
+                            "does seldom",
+                            "doesn't seldom",
+                            "seldom doesn't"
+                        ],
+                        "answer": "seldom does",
+                        "answer_index": 0,
+                        "hint": "簡答句中，頻率副詞放在助動詞 (does) 之前。且 \"seldom\" 不可與否定詞 (not) 連用。"
+                    },
+                    {
+                        "id": "m1-6-u5-q018",
+                        "question": "We wash our sports uniforms _____ a week.",
+                        "options": [
+                            "one",
+                            "first",
+                            "once",
+                            "once times"
+                        ],
+                        "answer": "once",
+                        "answer_index": 2,
+                        "hint": "表達「一次」的專用單字為 \"once\"，寫法為 once a week (一週一次)。"
+                    },
+                    {
+                        "id": "m1-6-u5-q019",
+                        "question": "They play sports in the park _____ month.",
+                        "options": [
+                            "every",
+                            "twice",
+                            "one",
+                            "each"
+                        ],
+                        "answer": "every",
+                        "answer_index": 0,
+                        "hint": "month 是單數名詞，前方用 \"every\" (每個)，\"every month\" 即為每個月。"
+                    },
+                    {
+                        "id": "m1-6-u5-q020",
+                        "question": "The boy _____ cares about his grades. He never studies and plays games all day.",
+                        "options": [
+                            "always",
+                            "usually",
+                            "often",
+                            "seldom"
+                        ],
+                        "answer": "seldom",
+                        "answer_index": 3,
+                        "hint": "後句說他從不讀書且整天打電動，推論他「很少」(seldom) 關心自己的成績。"
+                    },
+                    {
+                        "id": "m1-6-u5-q021",
+                        "question": "A: How often does the reporter visit the winning team? B: _____.",
+                        "options": [
+                            "On time",
+                            "Three times a year",
+                            "Very much",
+                            "For a week"
+                        ],
+                        "answer": "Three times a year",
+                        "answer_index": 1,
+                        "hint": "針對 How often 的回答，必須是表示頻率的詞組，如 \"Three times a year\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q022",
+                        "question": "A: Do you usually go to bed early? B: Yes, I _____.",
+                        "options": [
+                            "always go",
+                            "do usually",
+                            "usually do",
+                            "am usually"
+                        ],
+                        "answer": "usually do",
+                        "answer_index": 2,
+                        "hint": "簡答句中，頻率副詞 \"usually\" 需放在助動詞 \"do\" 之前。"
+                    },
+                    {
+                        "id": "m1-6-u5-q023",
+                        "question": "Hard work always _____. You will win the game next time!",
+                        "options": [
+                            "pays off",
+                            "pay off",
+                            "pays out",
+                            "to pay off"
+                        ],
+                        "answer": "pays off",
+                        "answer_index": 0,
+                        "hint": "\"Hard work\" 視為不可數名詞，動詞 pay 需加 s。片語 \"pay off\" 意為「得到回報」。"
+                    },
+                    {
+                        "id": "m1-6-u5-q024",
+                        "question": "The athlete trains hard. He _____ gives up, so he wins the trophy.",
+                        "options": [
+                            "never",
+                            "usually",
+                            "always",
+                            "often"
+                        ],
+                        "answer": "never",
+                        "answer_index": 0,
+                        "hint": "努力訓練且贏得獎盃，推論他「從不」(never) 放棄。"
+                    },
+                    {
+                        "id": "m1-6-u5-q025",
+                        "question": "A: _____ does Arthur swim? B: Every day.",
+                        "options": [
+                            "How much",
+                            "How long",
+                            "How often",
+                            "When"
+                        ],
+                        "answer": "How often",
+                        "answer_index": 2,
+                        "hint": "根據回答 \"Every day\"，詢問頻率需用 \"How often\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q026",
+                        "question": "The students are _____ late for the tug of war game. They are always early.",
+                        "options": [
+                            "often",
+                            "always",
+                            "usually",
+                            "never"
+                        ],
+                        "answer": "never",
+                        "answer_index": 3,
+                        "hint": "後半句提到他們「總是提早到」，可以推論他們「從不」(never) 遲到。頻率副詞 never 放在 be 動詞 are 之後。"
+                    },
+                    {
+                        "id": "m1-6-u5-q027",
+                        "question": "A: _____ does your brother win a trophy? B: Once a year.",
+                        "options": [
+                            "How much",
+                            "How long",
+                            "How often",
+                            "What time"
+                        ],
+                        "answer": "How often",
+                        "answer_index": 2,
+                        "hint": "回答是 \"Once a year\" (一年一次)，表示頻率，所以問句必須使用 \"How often\" (多久一次 / 多常)。"
+                    },
+                    {
+                        "id": "m1-6-u5-q028",
+                        "question": "He seldom eats fast food. = He doesn't _____ eat fast food.",
+                        "options": [
+                            "often",
+                            "never",
+                            "seldom",
+                            "always"
+                        ],
+                        "answer": "often",
+                        "answer_index": 0,
+                        "hint": "\"seldom\" (很少) 意思接近「不常」，因此可以改寫為 \"doesn't often\"。注意 never 和 seldom 不能與 don't/doesn't 連用。"
+                    },
+                    {
+                        "id": "m1-6-u5-q029",
+                        "question": "A: Do you usually do your homework at night? B: No, I _____.",
+                        "options": [
+                            "don't never",
+                            "never do",
+                            "usually don't",
+                            "do never"
+                        ],
+                        "answer": "never do",
+                        "answer_index": 1,
+                        "hint": "簡答句中，頻率副詞必須放在助動詞 (do) 的前面。選項 (A) 的 never 不能配否定詞；(B) never do 代表「我從不這麼做」。"
+                    },
+                    {
+                        "id": "m1-6-u5-q030",
+                        "question": "My brother _____ gets sick because he jumps rope every day.",
+                        "options": [
+                            "often",
+                            "always",
+                            "seldom",
+                            "usually"
+                        ],
+                        "answer": "seldom",
+                        "answer_index": 2,
+                        "hint": "後半句提到「他每天跳繩」，表示身體應該很健康，所以推論他「很少」(seldom) 生病。"
+                    },
+                    {
+                        "id": "m1-6-u5-q031",
+                        "question": "A: _____ do they practice for the sport? B: Every weekend.",
+                        "options": [
+                            "How long",
+                            "How many",
+                            "How often",
+                            "When"
+                        ],
+                        "answer": "How often",
+                        "answer_index": 2,
+                        "hint": "根據回答 \"Every weekend\" (每週末)，詢問頻率需用 \"How often\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q032",
+                        "question": "The coach is _____ angry when we don't put effort into the game.",
+                        "options": [
+                            "never",
+                            "seldom",
+                            "always",
+                            "sometimes is"
+                        ],
+                        "answer": "always",
+                        "answer_index": 2,
+                        "hint": "當我們不努力投入比賽時，教練「總是」(always) 會生氣。頻率副詞放在 be 動詞 is 之後。"
+                    },
+                    {
+                        "id": "m1-6-u5-q033",
+                        "question": "The good athlete _____ gives up easily, even when the game is hard.",
+                        "options": [
+                            "never",
+                            "often",
+                            "always",
+                            "usually"
+                        ],
+                        "answer": "never",
+                        "answer_index": 0,
+                        "hint": "好的運動員即使比賽很艱難也「從不」(never) 輕易放棄。符合本課主旨 \"Athletes Never Give Up\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q034",
+                        "question": "She cares about her grades, so she _____ studies hard.",
+                        "options": [
+                            "never",
+                            "always",
+                            "seldom",
+                            "doesn't"
+                        ],
+                        "answer": "always",
+                        "answer_index": 1,
+                        "hint": "前面提到她很在乎成績，因此可以推論她「總是」(always) 認真讀書。"
+                    },
+                    {
+                        "id": "m1-6-u5-q035",
+                        "question": "A: Does he sometimes swim in the pool? B: Yes, he _____.",
+                        "options": [
+                            "does sometimes",
+                            "sometimes does",
+                            "swims sometimes",
+                            "sometimes"
+                        ],
+                        "answer": "sometimes does",
+                        "answer_index": 1,
+                        "hint": "簡答句中，頻率副詞必須置於助動詞 does 之「前」，故選 \"sometimes does\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q036",
+                        "question": "I visit my uncle _____ two months.",
+                        "options": [
+                            "each",
+                            "for",
+                            "every",
+                            "once"
+                        ],
+                        "answer": "every",
+                        "answer_index": 2,
+                        "hint": "表示「每兩個月」，寫法為 \"every + 數字 + 複數名詞\"，故填入 \"every\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q037",
+                        "question": "Mr. Lin _____ notices the mistakes in my homework. He is a careful teacher.",
+                        "options": [
+                            "usually",
+                            "never",
+                            "seldom",
+                            "isn't"
+                        ],
+                        "answer": "usually",
+                        "answer_index": 0,
+                        "hint": "林老師是個細心的老師，所以他「通常」(usually) 會注意到作業裡的錯誤。"
+                    },
+                    {
+                        "id": "m1-6-u5-q038",
+                        "question": "A: How often do you wash the dog? B: _____.",
+                        "options": [
+                            "In the morning",
+                            "On weekends",
+                            "Twice a month",
+                            "For an hour"
+                        ],
+                        "answer": "Twice a month",
+                        "answer_index": 2,
+                        "hint": "回答 How often 的問句需要有明確的頻率，\"Twice a month\" (一個月兩次) 符合要求。"
+                    },
+                    {
+                        "id": "m1-6-u5-q039",
+                        "question": "They put no effort into the game, so they _____ win.",
+                        "options": [
+                            "seldom",
+                            "always",
+                            "often",
+                            "usually"
+                        ],
+                        "answer": "seldom",
+                        "answer_index": 0,
+                        "hint": "他們沒有為了比賽付出努力 (put no effort)，所以「很少」(seldom) 贏。"
+                    },
+                    {
+                        "id": "m1-6-u5-q040",
+                        "question": "_____ does the reporter ask you questions?",
+                        "options": [
+                            "How old",
+                            "How often",
+                            "How much",
+                            "How many"
+                        ],
+                        "answer": "How often",
+                        "answer_index": 1,
+                        "hint": "詢問動作發生的頻率「記者多常問你問題？」，使用 \"How often\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q041",
+                        "question": "A: Are you sometimes sick during winter? B: No, I _____.",
+                        "options": [
+                            "never do",
+                            "never am",
+                            "am never",
+                            "never"
+                        ],
+                        "answer": "never am",
+                        "answer_index": 1,
+                        "hint": "簡答句中，頻率副詞必須放在 be 動詞 am 的「前面」，所以是 \"never am\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q042",
+                        "question": "He _____ gets hurt when he plays basketball. He is very careful.",
+                        "options": [
+                            "seldom",
+                            "always",
+                            "usually",
+                            "often"
+                        ],
+                        "answer": "seldom",
+                        "answer_index": 0,
+                        "hint": "因為他很小心 (very careful)，所以打籃球時「很少」(seldom) 受傷。"
+                    },
+                    {
+                        "id": "m1-6-u5-q043",
+                        "question": "The boys play basketball in the park _____ weekends.",
+                        "options": [
+                            "at",
+                            "in",
+                            "on",
+                            "to"
+                        ],
+                        "answer": "on",
+                        "answer_index": 2,
+                        "hint": "表示「每逢週末 / 在週末」，介系詞搭配 on，片語為 \"on weekends\"。"
+                    },
+                    {
+                        "id": "m1-6-u5-q044",
+                        "question": "A: Does your mother usually cook dinner? B: Yes, she _____.",
+                        "options": [
+                            "usually does",
+                            "does usually",
+                            "usually cooks",
+                            "usually is"
+                        ],
+                        "answer": "usually does",
+                        "answer_index": 0,
+                        "hint": "簡答句，頻率副詞 usually 放在助動詞 does 之前。"
+                    },
+                    {
+                        "id": "m1-6-u5-q045",
+                        "question": "They _____ stop practicing before 8 p.m. They work very hard.",
+                        "options": [
+                            "usually",
+                            "seldom",
+                            "always",
+                            "often"
+                        ],
+                        "answer": "seldom",
+                        "answer_index": 1,
+                        "hint": "他們非常努力，推論他們「很少」(seldom) 在晚上八點前停止練習。"
+                    },
+                    {
+                        "id": "m1-6-u5-q046",
+                        "question": "A: How often do you clean your room? B: _____.",
+                        "options": [
+                            "Every morning",
+                            "On time",
+                            "Tomorrow",
+                            "Yes, I do"
+                        ],
+                        "answer": "Every morning",
+                        "answer_index": 0,
+                        "hint": "How often 需要回答頻率，\"Every morning\" (每天早上) 可用來表達頻率。"
+                    },
+                    {
+                        "id": "m1-6-u5-q047",
+                        "question": "My parents are _____ busy from early morning to late evening.",
+                        "options": [
+                            "never",
+                            "seldom",
+                            "sometimes",
+                            "always"
+                        ],
+                        "answer": "always",
+                        "answer_index": 3,
+                        "hint": "從清晨到深夜都在忙碌，表示「總是」(always) 很忙。"
+                    },
+                    {
+                        "id": "m1-6-u5-q048",
+                        "question": "A: Does Peter often jump rope? B: No, he _____.",
+                        "options": [
+                            "seldom does",
+                            "doesn't seldom",
+                            "seldom is",
+                            "never doesn't"
+                        ],
+                        "answer": "seldom does",
+                        "answer_index": 0,
+                        "hint": "簡答句，頻率副詞 seldom 放在助動詞 does 之前；且 seldom 本身具否定含意，不可再加 not，故 (A) 正確。"
+                    },
+                    {
+                        "id": "m1-6-u5-q049",
+                        "question": "It is a good habit to _____ be on time.",
+                        "options": [
+                            "never",
+                            "always",
+                            "seldom",
+                            "not"
+                        ],
+                        "answer": "always",
+                        "answer_index": 1,
+                        "hint": "準時是個好習慣，因此應該「總是」(always) 準時。"
+                    },
+                    {
+                        "id": "m1-6-u5-q050",
+                        "question": "Hard work pays off. The team _____ wins the tug of war.",
+                        "options": [
+                            "never",
+                            "seldom",
+                            "often",
+                            "doesn't"
+                        ],
+                        "answer": "often",
+                        "answer_index": 2,
+                        "hint": "努力會有回報，所以隊伍「時常」(often) 贏得拔河比賽。"
+                    }
+                ]
+            },
+            "scrambles": {
+                "vocab": [
+                    {
+                        "id": "m1-6-u5-sv001",
+                        "vocab_id": "m1-6-u5-v001",
+                        "sentence": "He is a senior high school student.",
+                        "sentence_chinese": "他是一名高中生。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv002",
+                        "vocab_id": "m1-6-u5-v002",
+                        "sentence": "We won the tug of war.",
+                        "sentence_chinese": "我們贏了拔河比賽。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv003",
+                        "vocab_id": "m1-6-u5-v003",
+                        "sentence": "The reporter is asking questions.",
+                        "sentence_chinese": "那位記者正在發問。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv004",
+                        "vocab_id": "m1-6-u5-v004",
+                        "sentence": "Can I ask you a question?",
+                        "sentence_chinese": "我可以問你一個問題嗎？"
+                    },
+                    {
+                        "id": "m1-6-u5-sv005",
+                        "vocab_id": "m1-6-u5-v005",
+                        "sentence": "That is a good question.",
+                        "sentence_chinese": "那是個好問題。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv006",
+                        "vocab_id": "m1-6-u5-v006",
+                        "sentence": "I need another pen.",
+                        "sentence_chinese": "我需要另一枝筆。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv007",
+                        "vocab_id": "m1-6-u5-v007",
+                        "sentence": "They want to win the game.",
+                        "sentence_chinese": "他們想要贏得比賽。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv008",
+                        "vocab_id": "m1-6-u5-v008",
+                        "sentence": "I often read books at night.",
+                        "sentence_chinese": "我時常在晚上看書。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv009",
+                        "vocab_id": "m1-6-u5-v009",
+                        "sentence": "Athletes train every day.",
+                        "sentence_chinese": "運動員每天訓練。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv010",
+                        "vocab_id": "m1-6-u5-v010",
+                        "sentence": "I brush my teeth twice a day.",
+                        "sentence_chinese": "我每天刷牙兩次。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv011",
+                        "vocab_id": "m1-6-u5-v011",
+                        "sentence": "Each student has a book.",
+                        "sentence_chinese": "每個學生都有一本書。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv012",
+                        "vocab_id": "m1-6-u5-v012",
+                        "sentence": "Did you finish your homework?",
+                        "sentence_chinese": "你完成作業了嗎？"
+                    },
+                    {
+                        "id": "m1-6-u5-sv013",
+                        "vocab_id": "m1-6-u5-v013",
+                        "sentence": "She never goes to bed late.",
+                        "sentence_chinese": "她從不晚睡。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv014",
+                        "vocab_id": "m1-6-u5-v014",
+                        "sentence": "He seldom eats fast food.",
+                        "sentence_chinese": "他很少吃速食。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv015",
+                        "vocab_id": "m1-6-u5-v015",
+                        "sentence": "Sometimes we play baseball.",
+                        "sentence_chinese": "有時候我們會打棒球。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv016",
+                        "vocab_id": "m1-6-u5-v016",
+                        "sentence": "I usually get up early.",
+                        "sentence_chinese": "我通常很早起床。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv017",
+                        "vocab_id": "m1-6-u5-v017",
+                        "sentence": "The sun always rises in the east.",
+                        "sentence_chinese": "太陽總是從東方升起。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv018",
+                        "vocab_id": "m1-6-u5-v018",
+                        "sentence": "I visit my grandparents once a week.",
+                        "sentence_chinese": "我每週拜訪祖父母一次。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv019",
+                        "vocab_id": "m1-6-u5-v019",
+                        "sentence": "She has a happy life.",
+                        "sentence_chinese": "她有著快樂的生活。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv020",
+                        "vocab_id": "m1-6-u5-v020",
+                        "sentence": "He is a great athlete.",
+                        "sentence_chinese": "他是位偉大的運動員。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv021",
+                        "vocab_id": "m1-6-u5-v021",
+                        "sentence": "It is too early to leave.",
+                        "sentence_chinese": "現在離開太早了。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv022",
+                        "vocab_id": "m1-6-u5-v022",
+                        "sentence": "I like to swim in the pool.",
+                        "sentence_chinese": "我喜歡在泳池裡游泳。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv023",
+                        "vocab_id": "m1-6-u5-v023",
+                        "sentence": "He stayed home because he was sick.",
+                        "sentence_chinese": "他因為生病而待在家。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv024",
+                        "vocab_id": "m1-6-u5-v024",
+                        "sentence": "Please stop talking.",
+                        "sentence_chinese": "請停止說話。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv025",
+                        "vocab_id": "m1-6-u5-v025",
+                        "sentence": "Basketball is my favorite sport.",
+                        "sentence_chinese": "籃球是我最喜歡的運動。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv026",
+                        "vocab_id": "m1-6-u5-v026",
+                        "sentence": "They care about the environment.",
+                        "sentence_chinese": "他們關心環境。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv027",
+                        "vocab_id": "m1-6-u5-v027",
+                        "sentence": "The winner gets a golden trophy.",
+                        "sentence_chinese": "贏家會獲得一個金獎盃。"
+                    },
+                    {
+                        "id": "m1-6-u5-sv028",
+                        "vocab_id": "m1-6-u5-v028",
+                        "sentence": "Did you notice the sign?",
+                        "sentence_chinese": "你有注意到那個標誌嗎？"
+                    },
+                    {
+                        "id": "m1-6-u5-sv029",
+                        "vocab_id": "m1-6-u5-v029",
+                        "sentence": "It takes effort to succeed.",
+                        "sentence_chinese": "成功需要努力。"
+                    }
+                ],
+                "phrases": [
+                    {
+                        "id": "m1-6-u5-sp001",
+                        "phrase_id": "m1-6-u5-p001",
+                        "sentence": "Hard work pays off in the end.",
+                        "sentence_chinese": "努力最終會有收穫的。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp002",
+                        "phrase_id": "m1-6-u5-p002",
+                        "sentence": "The boys are jumping rope.",
+                        "sentence_chinese": "男孩們正在跳繩。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp003",
+                        "phrase_id": "m1-6-u5-p003",
+                        "sentence": "We can't use phones during the class.",
+                        "sentence_chinese": "我們上課期間不能使用手機。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp004",
+                        "phrase_id": "m1-6-u5-p004",
+                        "sentence": "Arthur is on the swimming team.",
+                        "sentence_chinese": "Arthur 在游泳隊。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp005",
+                        "phrase_id": "m1-6-u5-p005",
+                        "sentence": "You win again! You rock!",
+                        "sentence_chinese": "你們又贏了。你們好厲害呀！"
+                    },
+                    {
+                        "id": "m1-6-u5-sp006",
+                        "phrase_id": "m1-6-u5-p006",
+                        "sentence": "How often do you swim?",
+                        "sentence_chinese": "你多常游泳？"
+                    },
+                    {
+                        "id": "m1-6-u5-sp007",
+                        "phrase_id": "m1-6-u5-p007",
+                        "sentence": "The old man plays sports in the park on weekends.",
+                        "sentence_chinese": "那位老人每週末在公園運動。"
+                    },
+                    {
+                        "id": "m1-6-u5-p008",
+                        "phrase_id": "m1-6-u5-p008",
+                        "sentence": "You can stay at my home for a week.",
+                        "sentence_chinese": "你可以住在我家一星期。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp009",
+                        "phrase_id": "m1-6-u5-p009",
+                        "sentence": "I never go out at night.",
+                        "sentence_chinese": "我在晚上從不外出。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp010",
+                        "phrase_id": "m1-6-u5-p010",
+                        "sentence": "Her effort can pay off.",
+                        "sentence_chinese": "她的努力能得到回報。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp011",
+                        "phrase_id": "m1-6-u5-p011",
+                        "sentence": "Thank you for your help.",
+                        "sentence_chinese": "謝謝你的幫忙。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp012",
+                        "phrase_id": "m1-6-u5-p012",
+                        "sentence": "Andy: Thank you a lot. Sam: No problem.",
+                        "sentence_chinese": "Andy: 非常感謝。 Sam: 不客氣。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp013",
+                        "phrase_id": "m1-6-u5-p013",
+                        "sentence": "Mr. Wu is always on time.",
+                        "sentence_chinese": "吳先生總是準時。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp014",
+                        "phrase_id": "m1-6-u5-p014",
+                        "sentence": "My father works hard from early morning to late evening.",
+                        "sentence_chinese": "我爸爸從清晨到夜晚都努力工作。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp015",
+                        "phrase_id": "m1-6-u5-p015",
+                        "sentence": "Some are doctors, and others are teachers.",
+                        "sentence_chinese": "有些是醫生，其餘那些是老師。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp016",
+                        "phrase_id": "m1-6-u5-p016",
+                        "sentence": "Be careful. Don't get hurt.",
+                        "sentence_chinese": "小心。別受傷了。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp017",
+                        "phrase_id": "m1-6-u5-p017",
+                        "sentence": "Never give up.",
+                        "sentence_chinese": "絕不要放棄。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp018",
+                        "phrase_id": "m1-6-u5-p018",
+                        "sentence": "Sally: Are you sick? Tina: No. I'm OK.",
+                        "sentence_chinese": "Sally: 妳生病了嗎？ Tina: 不。我很好。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp019",
+                        "phrase_id": "m1-6-u5-p019",
+                        "sentence": "The next day, he gets up early.",
+                        "sentence_chinese": "隔天，他早早起床到。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp020",
+                        "phrase_id": "m1-6-u5-p020",
+                        "sentence": "My grandfather cares about our health.",
+                        "sentence_chinese": "我祖父關心我們的健康。"
+                    },
+                    {
+                        "id": "m1-6-u5-sp021",
+                        "phrase_id": "m1-6-u5-p021",
+                        "sentence": "Let's cheer for their winning.",
+                        "sentence_chinese": "咱們為他們的勝利喝采。"
+                    }
+                ],
+                "grammar": [
+                    {
+                        "id": "m1-6-u5-sg001",
+                        "sentence": "I always finish my homework on time.",
+                        "sentence_chinese": "我總是準時完成我的作業。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg002",
+                        "sentence": "The senior high school students often train after school.",
+                        "sentence_chinese": "那些高中生時常在放學後訓練。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg003",
+                        "sentence": "The great athlete never gives up.",
+                        "sentence_chinese": "那位偉大的運動員從不放棄。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg004",
+                        "sentence": "Do you sometimes play sports on weekends?",
+                        "sentence_chinese": "你有時候會在週末運動嗎？"
+                    },
+                    {
+                        "id": "m1-6-u5-sg005",
+                        "sentence": "How often do you jump rope?",
+                        "sentence_chinese": "你多久跳繩一次？"
+                    },
+                    {
+                        "id": "m1-6-u5-sg006",
+                        "sentence": "We practice the tug of war twice a week.",
+                        "sentence_chinese": "我們一週練習兩次拔河。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg007",
+                        "sentence": "The reporter usually asks a lot of questions.",
+                        "sentence_chinese": "那位記者通常會問很多問題。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg008",
+                        "sentence": "My brother is seldom sick.",
+                        "sentence_chinese": "我哥哥很少生病。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg009",
+                        "sentence": "He seldom gets hurt during the game.",
+                        "sentence_chinese": "他在比賽期間很少受傷。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg010",
+                        "sentence": "They cheer for the team every time.",
+                        "sentence_chinese": "他們每次都為隊伍歡呼。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg011",
+                        "sentence": "How often does the coach train the athletes?",
+                        "sentence_chinese": "教練多久訓練這些運動員一次？"
+                    },
+                    {
+                        "id": "m1-6-u5-sg012",
+                        "sentence": "We visit our grandparents every two months.",
+                        "sentence_chinese": "我們每隔兩個月拜訪祖父母。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg013",
+                        "sentence": "The swimming team always practices in the morning.",
+                        "sentence_chinese": "游泳隊總是在早上練習。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg014",
+                        "sentence": "She never goes to bed late.",
+                        "sentence_chinese": "她從不晚睡。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg015",
+                        "sentence": "A: Do you usually swim at night? B: No, I seldom do.",
+                        "sentence_chinese": "A: 你通常在晚上游泳嗎？ B: 不，我很少這麼做。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg016",
+                        "sentence": "Does the student often ask another question?",
+                        "sentence_chinese": "這位學生時常問另一個問題嗎？"
+                    },
+                    {
+                        "id": "m1-6-u5-sg017",
+                        "sentence": "He sometimes forgets his books.",
+                        "sentence_chinese": "他有時候會忘記帶書。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg018",
+                        "sentence": "They win the game three times a year.",
+                        "sentence_chinese": "他們一年贏得三次比賽。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg019",
+                        "sentence": "I brush my teeth twice a day.",
+                        "sentence_chinese": "我一天刷兩次牙。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg020",
+                        "sentence": "How often do you wash the dog?",
+                        "sentence_chinese": "你多久洗一次狗？"
+                    },
+                    {
+                        "id": "m1-6-u5-sg021",
+                        "sentence": "You can stay at my home for a week.",
+                        "sentence_chinese": "你可以住在我家一星期。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg022",
+                        "sentence": "He cares about his grades and usually studies hard.",
+                        "sentence_chinese": "他關心他的成績且通常很認真讀書。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg023",
+                        "sentence": "The old man plays sports in the park every morning.",
+                        "sentence_chinese": "那位老人每天早上在公園運動。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg024",
+                        "sentence": "I visit my friends once a month.",
+                        "sentence_chinese": "我一個月拜訪朋友一次。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg025",
+                        "sentence": "Hard work usually pays off in the end.",
+                        "sentence_chinese": "努力通常最終會得到回報。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg026",
+                        "sentence": "Arthur is on the swimming team, and he swims every day.",
+                        "sentence_chinese": "Arthur在游泳隊，而且他每天游泳。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg027",
+                        "sentence": "The boys jump rope in the gym every weekend.",
+                        "sentence_chinese": "男孩們每週末在體育館跳繩。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg028",
+                        "sentence": "My father works hard from early morning to late evening.",
+                        "sentence_chinese": "我爸爸從早到晚努力工作。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg029",
+                        "sentence": "You rock! You always win the trophy.",
+                        "sentence_chinese": "你好厲害！你總是贏得獎盃。"
+                    },
+                    {
+                        "id": "m1-6-u5-sg030",
+                        "sentence": "He never notices the sign on the wall.",
+                        "sentence_chinese": "他從未注意到牆上的標誌。"
+                    }
+                ]
+            }
+        }
+    }
+}
