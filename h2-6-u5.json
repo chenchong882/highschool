@@ -1,1576 +1,1702 @@
 {
     "units": {
-        "m1-6-u5": {
-            "title": "Lesson 5",
+        "h2-6-u5": {
+            "title": "Unit 5",
             "vocab": [
                 {
-                    "id": "m1-6-u5-v001",
-                    "word": "senior high school",
-                    "part_of_speech": "名",
-                    "chinese": "高中",
-                    "sentence": "He is a senior high school student.",
-                    "sentence_chinese": "他是一名高中生。"
+                    "id": "h2-6-u5-v001",
+                    "word": "intelligence",
+                    "part_of_speech": "n.",
+                    "chinese": "智力；智慧",
+                    "sentence": "Elephants show remarkable intelligence in responding to danger.",
+                    "sentence_chinese": "大象在因應危險時展現出驚人的智慧。"
                 },
                 {
-                    "id": "m1-6-u5-v002",
-                    "word": "tug of war",
-                    "part_of_speech": "名",
-                    "chinese": "拔河",
-                    "sentence": "We won the tug of war.",
-                    "sentence_chinese": "我們贏了拔河比賽。"
+                    "id": "h2-6-u5-v002",
+                    "word": "sentimental",
+                    "part_of_speech": "adj.",
+                    "chinese": "感傷的；多愁善感的",
+                    "sentence": "The old photograph made my grandfather sentimental.",
+                    "sentence_chinese": "那張老照片讓我祖父變得很感傷。"
                 },
                 {
-                    "id": "m1-6-u5-v003",
-                    "word": "reporter",
-                    "part_of_speech": "名",
-                    "chinese": "記者",
-                    "sentence": "The reporter is asking questions.",
-                    "sentence_chinese": "那位記者正在發問。"
+                    "id": "h2-6-u5-v003",
+                    "word": "cognitive",
+                    "part_of_speech": "adj.",
+                    "chinese": "認知的；認知能力的",
+                    "sentence": "Reading improves students' cognitive skills over time.",
+                    "sentence_chinese": "閱讀會隨著時間提升學生的認知能力。"
                 },
                 {
-                    "id": "m1-6-u5-v004",
-                    "word": "ask",
-                    "part_of_speech": "動",
-                    "chinese": "詢問",
-                    "sentence": "Can I ask you a question?",
-                    "sentence_chinese": "我可以問你一個問題嗎？"
+                    "id": "h2-6-u5-v004",
+                    "word": "abstract",
+                    "part_of_speech": "adj.",
+                    "chinese": "抽象的",
+                    "sentence": "The teacher used pictures to explain an abstract idea.",
+                    "sentence_chinese": "老師用圖片來解釋一個抽象的概念。"
                 },
                 {
-                    "id": "m1-6-u5-v005",
-                    "word": "question",
-                    "part_of_speech": "名",
-                    "chinese": "問題",
-                    "sentence": "That is a good question.",
-                    "sentence_chinese": "那是個好問題。"
+                    "id": "h2-6-u5-v005",
+                    "word": "sophisticated",
+                    "part_of_speech": "adj.",
+                    "chinese": "複雜精密的；老練的",
+                    "sentence": "Modern cameras use sophisticated systems to capture clear images.",
+                    "sentence_chinese": "現代相機使用複雜精密的系統來拍攝清晰影像。"
                 },
                 {
-                    "id": "m1-6-u5-v006",
-                    "word": "another",
-                    "part_of_speech": "形",
-                    "chinese": "另一個的",
-                    "sentence": "I need another pen.",
-                    "sentence_chinese": "我需要另一枝筆。"
+                    "id": "h2-6-u5-v006",
+                    "word": "signature",
+                    "part_of_speech": "adj.",
+                    "chinese": "標誌性的；招牌的",
+                    "sentence": "The director is famous for his signature visual style.",
+                    "sentence_chinese": "那位導演以他標誌性的視覺風格聞名。"
                 },
                 {
-                    "id": "m1-6-u5-v007",
-                    "word": "win",
-                    "part_of_speech": "名",
-                    "chinese": "勝利",
-                    "sentence": "They want to win the game.",
-                    "sentence_chinese": "他們想要贏得比賽。"
+                    "id": "h2-6-u5-v007",
+                    "word": "manufacture",
+                    "part_of_speech": "v.",
+                    "chinese": "製造；生產",
+                    "sentence": "The company plans to manufacture electric bikes next year.",
+                    "sentence_chinese": "那家公司計畫明年生產電動自行車。"
                 },
                 {
-                    "id": "m1-6-u5-v008",
-                    "word": "often",
-                    "part_of_speech": "副",
-                    "chinese": "時常",
-                    "sentence": "I often read books at night.",
-                    "sentence_chinese": "我時常在晚上看書。"
+                    "id": "h2-6-u5-v008",
+                    "word": "mechanical",
+                    "part_of_speech": "adj.",
+                    "chinese": "機械的",
+                    "sentence": "A mechanical arm helped workers move heavy boxes.",
+                    "sentence_chinese": "一隻機械手臂協助工人搬運重箱子。"
                 },
                 {
-                    "id": "m1-6-u5-v009",
-                    "word": "train",
-                    "part_of_speech": "動",
-                    "chinese": "訓練",
-                    "sentence": "Athletes train every day.",
-                    "sentence_chinese": "運動員每天訓練。"
+                    "id": "h2-6-u5-v009",
+                    "word": "empathy",
+                    "part_of_speech": "n.",
+                    "chinese": "同理心",
+                    "sentence": "A good leader listens with empathy before making a decision.",
+                    "sentence_chinese": "好的領導者在做決定前會帶著同理心傾聽。"
                 },
                 {
-                    "id": "m1-6-u5-v010",
-                    "word": "twice",
-                    "part_of_speech": "副",
-                    "chinese": "兩次",
-                    "sentence": "I brush my teeth twice a day.",
-                    "sentence_chinese": "我每天刷牙兩次。"
+                    "id": "h2-6-u5-v010",
+                    "word": "mourning",
+                    "part_of_speech": "n.",
+                    "chinese": "哀悼；悲痛",
+                    "sentence": "The whole village was in mourning after the accident.",
+                    "sentence_chinese": "事故發生後，整個村莊都陷入哀悼。"
                 },
                 {
-                    "id": "m1-6-u5-v011",
-                    "word": "each",
-                    "part_of_speech": "形",
-                    "chinese": "每一個",
-                    "sentence": "Each student has a book.",
-                    "sentence_chinese": "每個學生都有一本書。"
+                    "id": "h2-6-u5-v011",
+                    "word": "exceptional",
+                    "part_of_speech": "adj.",
+                    "chinese": "非凡的；卓越的",
+                    "sentence": "Her exceptional memory helped her learn several languages.",
+                    "sentence_chinese": "她卓越的記憶力幫助她學會好幾種語言。"
                 },
                 {
-                    "id": "m1-6-u5-v012",
-                    "word": "homework",
-                    "part_of_speech": "名",
-                    "chinese": "作業",
-                    "sentence": "Did you finish your homework?",
-                    "sentence_chinese": "你完成作業了嗎？"
+                    "id": "h2-6-u5-v012",
+                    "word": "herd",
+                    "part_of_speech": "n.",
+                    "chinese": "獸群；畜群",
+                    "sentence": "A herd of elephants moved slowly across the river.",
+                    "sentence_chinese": "一群大象緩慢地穿越河流。"
                 },
                 {
-                    "id": "m1-6-u5-v013",
-                    "word": "Hard work pays off.",
-                    "part_of_speech": "句",
-                    "chinese": "努力就會有收穫。",
-                    "sentence": "Hard work pays off in the end.",
-                    "sentence_chinese": "努力最終會有收穫的。"
+                    "id": "h2-6-u5-v013",
+                    "word": "strategic",
+                    "part_of_speech": "adj.",
+                    "chinese": "策略性的；戰略的",
+                    "sentence": "The team made a strategic choice to save energy for the final game.",
+                    "sentence_chinese": "那支隊伍做出策略性的選擇，為決賽保存體力。"
                 },
                 {
-                    "id": "m1-6-u5-v014",
-                    "word": "never",
-                    "part_of_speech": "副",
-                    "chinese": "從不；未曾",
-                    "sentence": "She never goes to bed late.",
-                    "sentence_chinese": "她從不晚睡。"
+                    "id": "h2-6-u5-v014",
+                    "word": "rival",
+                    "part_of_speech": "n.",
+                    "chinese": "競爭對手",
+                    "sentence": "Our biggest rival launched a new product this week.",
+                    "sentence_chinese": "我們最大的競爭對手本週推出了一項新產品。"
                 },
                 {
-                    "id": "m1-6-u5-v015",
-                    "word": "seldom",
-                    "part_of_speech": "副",
-                    "chinese": "很少",
-                    "sentence": "He seldom eats fast food.",
-                    "sentence_chinese": "他很少吃速食。"
+                    "id": "h2-6-u5-v015",
+                    "word": "highlight",
+                    "part_of_speech": "v.",
+                    "chinese": "強調；凸顯",
+                    "sentence": "The report highlights the need for sustainable farming.",
+                    "sentence_chinese": "這份報告凸顯了永續農業的需求。"
                 },
                 {
-                    "id": "m1-6-u5-v016",
-                    "word": "sometimes",
-                    "part_of_speech": "副",
-                    "chinese": "有時候",
-                    "sentence": "Sometimes we play baseball.",
-                    "sentence_chinese": "有時候我們會打棒球。"
+                    "id": "h2-6-u5-v016",
+                    "word": "manifest",
+                    "part_of_speech": "v.",
+                    "chinese": "顯現；表現出",
+                    "sentence": "Stress can manifest itself in headaches or exhaustion.",
+                    "sentence_chinese": "壓力可能以頭痛或疲憊的形式表現出來。"
                 },
                 {
-                    "id": "m1-6-u5-v017",
-                    "word": "usually",
-                    "part_of_speech": "副",
-                    "chinese": "通常",
-                    "sentence": "I usually get up early.",
-                    "sentence_chinese": "我通常很早起床。"
+                    "id": "h2-6-u5-v017",
+                    "word": "influential",
+                    "part_of_speech": "adj.",
+                    "chinese": "有影響力的",
+                    "sentence": "The book became influential among young activists.",
+                    "sentence_chinese": "這本書在年輕倡議者之間變得很有影響力。"
                 },
                 {
-                    "id": "m1-6-u5-v018",
-                    "word": "always",
-                    "part_of_speech": "副",
-                    "chinese": "總是；永遠",
-                    "sentence": "The sun always rises in the east.",
-                    "sentence_chinese": "太陽總是從東方升起。"
+                    "id": "h2-6-u5-v018",
+                    "word": "narrative",
+                    "part_of_speech": "n.",
+                    "chinese": "敘述；故事",
+                    "sentence": "The film presents a powerful narrative about family and courage.",
+                    "sentence_chinese": "這部電影呈現了一個關於家庭與勇氣的有力故事。"
                 },
                 {
-                    "id": "m1-6-u5-v019",
-                    "word": "on time",
-                    "part_of_speech": "片",
-                    "chinese": "準時",
-                    "sentence": "Mr. Wu is always on time.",
-                    "sentence_chinese": "吳先生總是準時。"
+                    "id": "h2-6-u5-v019",
+                    "word": "portray",
+                    "part_of_speech": "v.",
+                    "chinese": "描述；描繪；飾演",
+                    "sentence": "The actor tried to portray the scientist as both brilliant and lonely.",
+                    "sentence_chinese": "那位演員試著把這位科學家描繪成既聰明又孤獨的人。"
                 },
                 {
-                    "id": "m1-6-u5-v020",
-                    "word": "once",
-                    "part_of_speech": "副",
-                    "chinese": "一次；曾經",
-                    "sentence": "I visit my grandparents once a week.",
-                    "sentence_chinese": "我每週拜訪祖父母一次。"
+                    "id": "h2-6-u5-v020",
+                    "word": "viewer",
+                    "part_of_speech": "n.",
+                    "chinese": "觀眾",
+                    "sentence": "Every viewer may understand the ending from a different perspective.",
+                    "sentence_chinese": "每位觀眾都可能從不同的視角理解結局。"
                 },
                 {
-                    "id": "m1-6-u5-v021",
-                    "word": "life",
-                    "part_of_speech": "名",
-                    "chinese": "生活；人生",
-                    "sentence": "She has a happy life.",
-                    "sentence_chinese": "她有著快樂的生活。"
+                    "id": "h2-6-u5-v021",
+                    "word": "distinctive",
+                    "part_of_speech": "adj.",
+                    "chinese": "獨特的；有特色的",
+                    "sentence": "The artist's distinctive colors make her paintings easy to recognize.",
+                    "sentence_chinese": "那位藝術家獨特的用色讓她的畫作很容易被認出。"
                 },
                 {
-                    "id": "m1-6-u5-v022",
-                    "word": "athlete",
-                    "part_of_speech": "名",
-                    "chinese": "運動員",
-                    "sentence": "He is a great athlete.",
-                    "sentence_chinese": "他是位偉大的運動員。"
+                    "id": "h2-6-u5-v022",
+                    "word": "visual",
+                    "part_of_speech": "adj.",
+                    "chinese": "視覺的",
+                    "sentence": "The museum uses visual displays to explain local history.",
+                    "sentence_chinese": "博物館使用視覺展示來說明地方歷史。"
                 },
                 {
-                    "id": "m1-6-u5-v023",
-                    "word": "early",
-                    "part_of_speech": "形",
-                    "chinese": "早的",
-                    "sentence": "It is too early to leave.",
-                    "sentence_chinese": "現在離開太早了。"
+                    "id": "h2-6-u5-v023",
+                    "word": "subtle",
+                    "part_of_speech": "adj.",
+                    "chinese": "細微的；不易察覺的",
+                    "sentence": "There was a subtle change in her voice when she mentioned home.",
+                    "sentence_chinese": "當她提到家時，她的聲音出現了細微的變化。"
                 },
                 {
-                    "id": "m1-6-u5-v024",
-                    "word": "swim",
-                    "part_of_speech": "動",
-                    "chinese": "游泳",
-                    "sentence": "I like to swim in the pool.",
-                    "sentence_chinese": "我喜歡在泳池裡游泳。"
+                    "id": "h2-6-u5-v024",
+                    "word": "fantasy",
+                    "part_of_speech": "n.",
+                    "chinese": "幻想；奇幻作品",
+                    "sentence": "The fantasy novel draws from several old myths.",
+                    "sentence_chinese": "這本奇幻小說取材自幾個古老神話。"
                 },
                 {
-                    "id": "m1-6-u5-v025",
-                    "word": "jump rope",
-                    "part_of_speech": "片",
-                    "chinese": "跳繩",
-                    "sentence": "The boys are jumping rope.",
-                    "sentence_chinese": "男孩們正在跳繩。"
+                    "id": "h2-6-u5-v025",
+                    "word": "comedy",
+                    "part_of_speech": "n.",
+                    "chinese": "喜劇",
+                    "sentence": "The comedy uses everyday problems to make viewers laugh.",
+                    "sentence_chinese": "這部喜劇用日常問題讓觀眾發笑。"
                 },
                 {
-                    "id": "m1-6-u5-v026",
-                    "word": "get hurt",
-                    "part_of_speech": "片",
-                    "chinese": "受傷",
-                    "sentence": "Be careful. Don't get hurt.",
-                    "sentence_chinese": "小心。別受傷了。"
+                    "id": "h2-6-u5-v026",
+                    "word": "resolve",
+                    "part_of_speech": "v.",
+                    "chinese": "解決；下定決心",
+                    "sentence": "The manager stepped in to resolve the dispute.",
+                    "sentence_chinese": "經理介入來解決這場糾紛。"
                 },
                 {
-                    "id": "m1-6-u5-v027",
-                    "word": "during",
-                    "part_of_speech": "介",
-                    "chinese": "在…期間",
-                    "sentence": "We can't use phones during the class.",
-                    "sentence_chinese": "我們上課期間不能使用手機。"
+                    "id": "h2-6-u5-v027",
+                    "word": "streamlined",
+                    "part_of_speech": "adj.",
+                    "chinese": "流線型的；精簡高效的",
+                    "sentence": "The new app has a streamlined design that saves users time.",
+                    "sentence_chinese": "這款新 App 有精簡高效的設計，可以節省使用者時間。"
                 },
                 {
-                    "id": "m1-6-u5-v028",
-                    "word": "sick",
-                    "part_of_speech": "形",
-                    "chinese": "生病的",
-                    "sentence": "He stayed home because he was sick.",
-                    "sentence_chinese": "他因為生病而待在家。"
+                    "id": "h2-6-u5-v028",
+                    "word": "perspective",
+                    "part_of_speech": "n.",
+                    "chinese": "觀點；視角",
+                    "sentence": "Travel can change a person's perspective on life.",
+                    "sentence_chinese": "旅行可以改變一個人對人生的觀點。"
                 },
                 {
-                    "id": "m1-6-u5-v029",
-                    "word": "stop",
-                    "part_of_speech": "動",
-                    "chinese": "停止",
-                    "sentence": "Please stop talking.",
-                    "sentence_chinese": "請停止說話。"
+                    "id": "h2-6-u5-v029",
+                    "word": "tackle",
+                    "part_of_speech": "v.",
+                    "chinese": "處理；應對",
+                    "sentence": "The city must tackle the problem of air pollution.",
+                    "sentence_chinese": "這座城市必須處理空氣污染的問題。"
                 },
                 {
-                    "id": "m1-6-u5-v030",
-                    "word": "sport",
-                    "part_of_speech": "名",
-                    "chinese": "運動",
-                    "sentence": "Basketball is my favorite sport.",
-                    "sentence_chinese": "籃球是我最喜歡的運動。"
+                    "id": "h2-6-u5-v030",
+                    "word": "characteristic",
+                    "part_of_speech": "n.; adj.",
+                    "chinese": "特有的；典型的；特徵",
+                    "sentence": "Curiosity is a key characteristic of successful learners.",
+                    "sentence_chinese": "好奇心是成功學習者的一項關鍵特徵。"
                 },
                 {
-                    "id": "m1-6-u5-v031",
-                    "word": "care",
-                    "part_of_speech": "動",
-                    "chinese": "在乎；關心",
-                    "sentence": "They care about the environment.",
-                    "sentence_chinese": "他們關心環境。"
+                    "id": "h2-6-u5-v031",
+                    "word": "innovation",
+                    "part_of_speech": "n.",
+                    "chinese": "創新",
+                    "sentence": "Innovation often comes from people who push the boundaries.",
+                    "sentence_chinese": "創新經常來自那些突破界限的人。"
                 },
                 {
-                    "id": "m1-6-u5-v032",
-                    "word": "trophy",
-                    "part_of_speech": "名",
-                    "chinese": "獎盃",
-                    "sentence": "The winner gets a golden trophy.",
-                    "sentence_chinese": "贏家會獲得一個金獎盃。"
+                    "id": "h2-6-u5-v032",
+                    "word": "artistic",
+                    "part_of_speech": "adj.",
+                    "chinese": "藝術的；有藝術氣息的",
+                    "sentence": "The city is known for its artistic energy and street performances.",
+                    "sentence_chinese": "這座城市以其藝術氣息和街頭表演聞名。"
                 },
                 {
-                    "id": "m1-6-u5-v033",
-                    "word": "notice",
-                    "part_of_speech": "動",
-                    "chinese": "注意到",
-                    "sentence": "Did you notice the sign?",
-                    "sentence_chinese": "你有注意到那個標誌嗎？"
+                    "id": "h2-6-u5-v033",
+                    "word": "exhaustion",
+                    "part_of_speech": "n.",
+                    "chinese": "精疲力盡；疲憊",
+                    "sentence": "After weeks of hard work, exhaustion began to affect the team.",
+                    "sentence_chinese": "在數週辛勤工作後，疲憊開始影響團隊。"
                 },
                 {
-                    "id": "m1-6-u5-v034",
-                    "word": "effort",
-                    "part_of_speech": "名",
-                    "chinese": "努力",
-                    "sentence": "It takes effort to succeed.",
-                    "sentence_chinese": "成功需要努力。"
+                    "id": "h2-6-u5-v034",
+                    "word": "activist",
+                    "part_of_speech": "n.",
+                    "chinese": "社運人士；倡議者",
+                    "sentence": "The activist spoke clearly about the need for clean water.",
+                    "sentence_chinese": "那位倡議者清楚地談到乾淨用水的需求。"
+                },
+                {
+                    "id": "h2-6-u5-v035",
+                    "word": "mediate",
+                    "part_of_speech": "v.",
+                    "chinese": "調解；斡旋",
+                    "sentence": "A teacher helped mediate the argument between the two students.",
+                    "sentence_chinese": "一位老師協助調解兩名學生之間的爭執。"
+                },
+                {
+                    "id": "h2-6-u5-v036",
+                    "word": "dispute",
+                    "part_of_speech": "n.",
+                    "chinese": "爭論；糾紛",
+                    "sentence": "The dispute was rooted in a simple misunderstanding.",
+                    "sentence_chinese": "這場糾紛根源於一個單純的誤會。"
+                },
+                {
+                    "id": "h2-6-u5-v037",
+                    "word": "prolonged",
+                    "part_of_speech": "adj.",
+                    "chinese": "長時間的；持久的",
+                    "sentence": "Prolonged stress can harm both body and mind.",
+                    "sentence_chinese": "長時間的壓力會傷害身心。"
+                },
+                {
+                    "id": "h2-6-u5-v038",
+                    "word": "emphasis",
+                    "part_of_speech": "n.",
+                    "chinese": "強調；重點",
+                    "sentence": "The course places emphasis on speaking and listening.",
+                    "sentence_chinese": "這門課強調口說與聽力。"
+                },
+                {
+                    "id": "h2-6-u5-v039",
+                    "word": "solely",
+                    "part_of_speech": "adv.",
+                    "chinese": "僅僅；單獨地",
+                    "sentence": "The decision was based solely on the available evidence.",
+                    "sentence_chinese": "這項決定僅僅以現有證據為基礎。"
+                },
+                {
+                    "id": "h2-6-u5-v040",
+                    "word": "sustainable",
+                    "part_of_speech": "adj.",
+                    "chinese": "永續的；可持續的",
+                    "sentence": "The village developed a sustainable plan for using water.",
+                    "sentence_chinese": "這個村莊制定了一項永續用水計畫。"
                 }
             ],
             "phrases": [
                 {
-                    "id": "m1-6-u5-p001",
-                    "phrase": "on... team",
-                    "chinese": "在…隊",
-                    "sentence": "Arthur is on the swimming team.",
-                    "sentence_chinese": "Arthur在游泳隊。"
+                    "id": "h2-6-u5-p001",
+                    "phrase": "in responding to + N",
+                    "chinese": "因應；對……做出回應",
+                    "sentence": "The school changed its policy in responding to parents' concerns.",
+                    "sentence_chinese": "學校因應家長的擔憂而改變政策。"
                 },
                 {
-                    "id": "m1-6-u5-p002",
-                    "phrase": "人/事物 + rock(s)",
-                    "chinese": "人/事物很棒/超強",
-                    "sentence": "You win again! You guys rock!",
-                    "sentence_chinese": "你們又贏了。你們好厲害呀！"
+                    "id": "h2-6-u5-p002",
+                    "phrase": "be responsive to + N",
+                    "chinese": "積極回應；對……反應良好",
+                    "sentence": "Good teachers are responsive to students' different needs.",
+                    "sentence_chinese": "好老師會積極回應學生不同的需求。"
                 },
                 {
-                    "id": "m1-6-u5-p003",
-                    "phrase": "how often",
-                    "chinese": "多常；多久一次",
-                    "sentence": "David: How often do you swim? John: Every day.",
-                    "sentence_chinese": "你多常游泳？ 每天。"
+                    "id": "h2-6-u5-p003",
+                    "phrase": "an array of + N",
+                    "chinese": "一系列；大量各式各樣的……",
+                    "sentence": "The festival offers an array of artistic performances.",
+                    "sentence_chinese": "這個節慶提供一系列藝術表演。"
                 },
                 {
-                    "id": "m1-6-u5-p004",
-                    "phrase": "on weekends",
-                    "chinese": "每/在週末",
-                    "sentence": "The old man plays sports in the park on weekends.",
-                    "sentence_chinese": "那位老人每週末在公園運動。"
+                    "id": "h2-6-u5-p004",
+                    "phrase": "be rooted in + N",
+                    "chinese": "根源於；深植於",
+                    "sentence": "Her confidence is rooted in years of hard practice.",
+                    "sentence_chinese": "她的自信根源於多年的努力練習。"
                 },
                 {
-                    "id": "m1-6-u5-p005",
-                    "phrase": "for + 一段時間",
-                    "chinese": "…（時間）之久",
-                    "sentence": "You can stay at my home for a week.",
-                    "sentence_chinese": "你可以住在我家一星期。"
+                    "id": "h2-6-u5-p005",
+                    "phrase": "draw from + N",
+                    "chinese": "取材自；源自",
+                    "sentence": "The narrative draws from the writer's childhood memories.",
+                    "sentence_chinese": "這個故事取材自作家的童年記憶。"
                 },
                 {
-                    "id": "m1-6-u5-p006",
-                    "phrase": "at night = in the night",
-                    "chinese": "在晚上",
-                    "sentence": "I never go out at night.",
-                    "sentence_chinese": "我在晚上從不外出。"
+                    "id": "h2-6-u5-p006",
+                    "phrase": "derive from + N",
+                    "chinese": "源自；衍生自",
+                    "sentence": "Many English words derive from Latin.",
+                    "sentence_chinese": "許多英文單字源自拉丁文。"
                 },
                 {
-                    "id": "m1-6-u5-p007",
-                    "phrase": "pay off",
-                    "chinese": "獲得回報；清償",
-                    "sentence": "Her effort can pay off.",
-                    "sentence_chinese": "她的努力能得到回報。"
+                    "id": "h2-6-u5-p007",
+                    "phrase": "be based on + N",
+                    "chinese": "以……為基礎",
+                    "sentence": "The movie is based on a true story.",
+                    "sentence_chinese": "這部電影以真實故事為基礎。"
                 },
                 {
-                    "id": "m1-6-u5-p008",
-                    "phrase": "thank you for + 名/V-ing",
-                    "chinese": "為了…而感謝",
-                    "sentence": "Thank you for your help.",
-                    "sentence_chinese": "謝謝你的幫忙。"
+                    "id": "h2-6-u5-p008",
+                    "phrase": "draw on/upon + N",
+                    "chinese": "利用；憑藉",
+                    "sentence": "The leader drew on her experience to resolve the dispute.",
+                    "sentence_chinese": "那位領導者憑藉她的經驗解決糾紛。"
                 },
                 {
-                    "id": "m1-6-u5-p009",
-                    "phrase": "No problem.",
-                    "chinese": "不客氣。；沒問題。",
-                    "sentence": "Andy: Thank you a lot. Sam: No problem.",
-                    "sentence_chinese": "非常感謝。 不客氣。"
+                    "id": "h2-6-u5-p009",
+                    "phrase": "draw up + N",
+                    "chinese": "草擬；制定",
+                    "sentence": "The committee drew up a plan for sustainable development.",
+                    "sentence_chinese": "委員會制定了一項永續發展計畫。"
                 },
                 {
-                    "id": "m1-6-u5-p010",
-                    "phrase": "on time",
-                    "chinese": "準時",
-                    "sentence": "Mr. Wu is always on time.",
-                    "sentence_chinese": "吳先生總是準時。"
+                    "id": "h2-6-u5-p010",
+                    "phrase": "push (the) boundaries",
+                    "chinese": "突破界限；挑戰極限",
+                    "sentence": "Great artists often push the boundaries of visual expression.",
+                    "sentence_chinese": "偉大的藝術家經常突破視覺表達的界限。"
                 },
                 {
-                    "id": "m1-6-u5-p011",
-                    "phrase": "from early morning to late evening",
-                    "chinese": "從清晨到夜晚",
-                    "sentence": "My father works hard from early morning to late evening.",
-                    "sentence_chinese": "我爸爸從清晨到夜晚都努力工作。"
+                    "id": "h2-6-u5-p011",
+                    "phrase": "push the envelope",
+                    "chinese": "突破常規",
+                    "sentence": "The studio pushed the envelope with its new animation style.",
+                    "sentence_chinese": "那間工作室用新的動畫風格突破常規。"
                 },
                 {
-                    "id": "m1-6-u5-p012",
-                    "phrase": "some..., and others...",
-                    "chinese": "有/一些…，其餘那些…",
-                    "sentence": "Some are doctors, and others are teachers.",
-                    "sentence_chinese": "有些是醫生，其餘那些是老師。"
+                    "id": "h2-6-u5-p012",
+                    "phrase": "push the limits",
+                    "chinese": "突破極限",
+                    "sentence": "The athlete pushed the limits of human endurance.",
+                    "sentence_chinese": "那位運動員突破了人類耐力的極限。"
                 },
                 {
-                    "id": "m1-6-u5-p013",
-                    "phrase": "jump rope",
-                    "chinese": "跳繩",
-                    "sentence": "The boys are jumping rope.",
-                    "sentence_chinese": "男孩們正在跳繩。"
+                    "id": "h2-6-u5-p013",
+                    "phrase": "push the barriers",
+                    "chinese": "打破障礙",
+                    "sentence": "New technology can push the barriers of medical treatment.",
+                    "sentence_chinese": "新科技可以打破醫療治療的障礙。"
                 },
                 {
-                    "id": "m1-6-u5-p014",
-                    "phrase": "get / be動詞 + hurt",
-                    "chinese": "受傷",
-                    "sentence": "Be careful. Don't get hurt.",
-                    "sentence_chinese": "小心。別受傷了。"
+                    "id": "h2-6-u5-p014",
+                    "phrase": "take sb/sth for granted",
+                    "chinese": "視……為理所當然",
+                    "sentence": "We should not take clean water for granted.",
+                    "sentence_chinese": "我們不應該把乾淨的水視為理所當然。"
                 },
                 {
-                    "id": "m1-6-u5-p015",
-                    "phrase": "give up",
-                    "chinese": "放棄",
-                    "sentence": "Never give up.",
-                    "sentence_chinese": "絕不要放棄。"
+                    "id": "h2-6-u5-p015",
+                    "phrase": "take it for granted that + S + V",
+                    "chinese": "認為……是理所當然",
+                    "sentence": "Many viewers take it for granted that comedy is easy to make.",
+                    "sentence_chinese": "許多觀眾認為喜劇很容易製作是理所當然的。"
                 },
                 {
-                    "id": "m1-6-u5-p016",
-                    "phrase": "be動詞 / get sick",
-                    "chinese": "生病",
-                    "sentence": "Sally: Are you sick? Tina: No. I'm OK.",
-                    "sentence_chinese": "妳生病了嗎？ 不。我很好。"
+                    "id": "h2-6-u5-p016",
+                    "phrase": "take sth as a given",
+                    "chinese": "把……視為既定事實",
+                    "sentence": "Do not take success as a given before the work is finished.",
+                    "sentence_chinese": "在工作完成前，不要把成功視為既定事實。"
                 },
                 {
-                    "id": "m1-6-u5-p017",
-                    "phrase": "the next day",
-                    "chinese": "隔天",
-                    "sentence": "The next day, he gets up early.",
-                    "sentence_chinese": "隔天，他早早起床。"
+                    "id": "h2-6-u5-p017",
+                    "phrase": "step in",
+                    "chinese": "介入；出面處理",
+                    "sentence": "When the argument grew louder, a teacher stepped in.",
+                    "sentence_chinese": "當爭吵變得更大聲時，一位老師介入了。"
                 },
                 {
-                    "id": "m1-6-u5-p018",
-                    "phrase": "care about + 名/代名",
-                    "chinese": "關心；在乎…",
-                    "sentence": "My grandfather cares about our health.",
-                    "sentence_chinese": "我祖父關心我們的健康。"
-                },
-                {
-                    "id": "m1-6-u5-p019",
-                    "phrase": "cheer for...",
-                    "chinese": "為…歡呼/喝采",
-                    "sentence": "Let's cheer for their winning.",
-                    "sentence_chinese": "咱們為他們的勝利喝采。"
+                    "id": "h2-6-u5-p018",
+                    "phrase": "step into + N/V-ing",
+                    "chinese": "接手；開始擔任",
+                    "sentence": "She stepped into the role of team leader after the manager left.",
+                    "sentence_chinese": "經理離開後，她接手擔任團隊領導者。"
                 }
             ],
             "grammar": {
                 "tips": [
                     {
-                        "label": "Tip 1",
-                        "text": "頻率副詞位置口訣：放在「be 動詞之後，一般動詞之前，助動詞與本動詞之間」。"
+                        "label": "回應與反應",
+                        "text": "in responding to 後面接名詞，表示「因應某事」；be responsive to 後面接名詞，表示「對某事反應良好」。"
                     },
                     {
-                        "label": "Tip 2",
-                        "text": "詢問頻率句型：How often + do/does + 主詞 + 原形動詞...? 用來詢問動作發生的頻率（多常 / 多久一次）。"
+                        "label": "來源與基礎",
+                        "text": "be rooted in、draw from、derive from 和 be based on 都可說明事物的來源或基礎，但語氣略有不同。"
                     },
                     {
-                        "label": "Tip 3",
-                        "text": "表達頻率的寫法：先寫「次數」，再寫「時間」（例：twice a week）；或是用 every + 時間（例：every month）。"
+                        "label": "draw 系列",
+                        "text": "draw from 偏向「取材自」，draw on/upon 偏向「利用、憑藉」，draw up 則是「草擬、制定」。"
+                    },
+                    {
+                        "label": "push 系列",
+                        "text": "push the boundaries、push the envelope、push the limits 和 push the barriers 都和突破限制有關。"
+                    },
+                    {
+                        "label": "take for granted",
+                        "text": "take A for granted 表示把 A 視為理所當然；take it for granted that 後面接完整子句。"
+                    },
+                    {
+                        "label": "step 系列",
+                        "text": "step in 表示介入；step into 後面接名詞或 V-ing，表示接手或開始擔任某角色。"
                     }
                 ],
                 "notes": [
                     {
-                        "title": "規則 1：頻率副詞的種類與程度",
-                        "rule": "always > usually > often > sometimes > seldom > never",
-                        "description": "always (總是 100%) > usually (通常 90%) > often (時常 70%) > sometimes (有時 50%) > seldom (很少 20%) > never (從不 0%)",
-                        "examples": []
-                    },
-                    {
-                        "title": "規則 2：頻率副詞的位置",
-                        "rule": "be 動詞之後 / 一般動詞之前 / 助動詞與本動詞之間 / 簡答句",
-                        "description": "依據動詞屬性決定頻率副詞的擺放位置。",
+                        "title": "in responding to 與 be responsive to",
+                        "rule": "in responding to + N；be responsive to + N",
+                        "description": "in responding to 強調採取行動來因應某個情況；be responsive to 強調能積極回應需求、意見或變化。",
                         "examples": [
-                            "The athlete is always on time. (那位運動員總是準時。)",
-                            "He often swims in the morning. (他時常在早上游泳。)",
-                            "Do you sometimes jump rope? (你有時候會跳繩嗎？)",
-                            "Yes, I usually do. / No, he never is."
+                            "The team changed its strategy in responding to the rival's move.",
+                            "A sustainable city must be responsive to its citizens' needs."
                         ]
                     },
                     {
-                        "title": "規則 3：seldom 與 never 的絕對禁忌",
-                        "rule": "不可與否定詞連用",
-                        "description": "seldom 與 never 本身已帶有否定含意，因此絕對不可再與 not 或否定助動詞 (don't/doesn't) 連用。",
+                        "title": "表示來源或基礎",
+                        "rule": "be rooted in / draw from / derive from / be based on + N",
+                        "description": "這些片語都可連接名詞來說明來源。be rooted in 常指深層根源；draw from 常指創作取材；derive from 常指字源或演變；be based on 常指明確依據。",
                         "examples": [
-                            "錯誤示範：He doesn't never give up.",
-                            "正確寫法：He never gives up. (他從不放棄。)"
+                            "The dispute was rooted in a lack of empathy.",
+                            "The fantasy story draws from local legends.",
+                            "The word derives from Greek.",
+                            "The film is based on a true narrative."
                         ]
                     },
                     {
-                        "title": "規則 4：How often 的常見回答",
-                        "rule": "次數 + 時間 / every 的用法",
-                        "description": "回答 How often 時常使用的時間頻率表達方式。",
+                        "title": "draw 的常見片語",
+                        "rule": "draw from + N；draw on/upon + N；draw up + N",
+                        "description": "draw from 表示來源或取材；draw on/upon 表示利用資源、經驗或知識；draw up 表示草擬文件、計畫或規則。",
                         "examples": [
-                            "once a day (一天一次), twice a week (一週兩次)",
-                            "every month (每個月), every two weeks (每兩週/每隔一週)"
+                            "The artist drew from childhood memories.",
+                            "The activist drew on data to support her argument.",
+                            "The group drew up a new plan."
+                        ]
+                    },
+                    {
+                        "title": "push 系列片語",
+                        "rule": "push the boundaries / envelope / limits / barriers",
+                        "description": "這些片語都描述突破原有範圍。boundaries 是界限；envelope 是常規或既有框架；limits 是極限；barriers 是障礙。",
+                        "examples": [
+                            "The invention pushed the boundaries of mechanical design.",
+                            "The director pushed the envelope with a distinctive visual style.",
+                            "The athlete pushed the limits of endurance.",
+                            "The policy helped push the barriers to education."
+                        ]
+                    },
+                    {
+                        "title": "take for granted 的句型",
+                        "rule": "take sb/sth for granted；take it for granted that + S + V；take sth as a given",
+                        "description": "這三個說法都和「認為某事理所當然」有關。注意 take it for granted that 中的 it 是形式受詞，that 後接完整子句。",
+                        "examples": [
+                            "Do not take your family's support for granted.",
+                            "Many people take it for granted that technology will solve every problem.",
+                            "We should not take clean air as a given."
+                        ]
+                    },
+                    {
+                        "title": "step in 與 step into",
+                        "rule": "step in；step into + N/V-ing",
+                        "description": "step in 不及物，表示介入處理；step into 後面需要受詞，常用來表示接手職務或開始進入某種角色。",
+                        "examples": [
+                            "The teacher stepped in to mediate the dispute.",
+                            "She stepped into managing the project during a difficult week."
                         ]
                     }
                 ],
                 "quiz": [
                     {
-                        "id": "m1-6-u5-q001",
-                        "question": "The great athlete _____ late for his training. He is always on time.",
+                        "id": "h2-6-u5-q001",
+                        "question": "The school changed its schedule _____ the students' complaints.",
                         "options": [
-                            "never is",
-                            "is never",
-                            "seldom is",
-                            "is seldom"
+                            "A. in responding to",
+                            "B. take it for granted",
+                            "C. push the limits",
+                            "D. step into"
                         ],
-                        "answer": "is never",
+                        "answer": "A",
+                        "answer_index": 0,
+                        "hint": "in responding to + N 表示「因應某事」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q002",
+                        "question": "Good service should be _____ customers' needs.",
+                        "options": [
+                            "A. rooted in",
+                            "B. responsive to",
+                            "C. based on",
+                            "D. drawn up"
+                        ],
+                        "answer": "B",
                         "answer_index": 1,
-                        "hint": "\"late\" 是形容詞，搭配 be 動詞。頻率副詞 \"never\" 必須放在 be 動詞「之後」。後句提到他總是準時，可知他「從不」遲到。"
+                        "hint": "be responsive to + N 表示「對……積極回應」。"
                     },
                     {
-                        "id": "m1-6-u5-q002",
-                        "question": "We are on the tug of war team, and we _____ the game.",
+                        "id": "h2-6-u5-q003",
+                        "question": "The exhibit shows _____ paintings, photos, and videos.",
                         "options": [
-                            "win usually",
-                            "usually wins",
-                            "usually win",
-                            "are usually win"
+                            "A. a rival of",
+                            "B. a herd of",
+                            "C. an array of",
+                            "D. a dispute of"
                         ],
-                        "answer": "usually win",
+                        "answer": "C",
                         "answer_index": 2,
-                        "hint": "\"win\" 是一般動詞，頻率副詞 \"usually\" 應放在一般動詞「之前」。主詞為 We，動詞維持原形。"
+                        "hint": "an array of 表示「一系列；各式各樣的」。"
                     },
                     {
-                        "id": "m1-6-u5-q003",
-                        "question": "A: _____ do you practice swimming? B: Every day.",
+                        "id": "h2-6-u5-q004",
+                        "question": "His artistic style is deeply _____ traditional culture.",
                         "options": [
-                            "How much",
-                            "How long",
-                            "How many times",
-                            "How often"
+                            "A. responsive to",
+                            "B. derived to",
+                            "C. drawn up",
+                            "D. rooted in"
                         ],
-                        "answer": "How often",
+                        "answer": "D",
                         "answer_index": 3,
-                        "hint": "根據回答 \"Every day\" (每天) 可知，此題在詢問動作的「頻率」，必須使用 \"How often\"。"
+                        "hint": "be rooted in + N 表示「根源於；深植於」。"
                     },
                     {
-                        "id": "m1-6-u5-q004",
-                        "question": "The reporter _____ questions during the game.",
+                        "id": "h2-6-u5-q005",
+                        "question": "The fantasy film _____ several ancient stories.",
                         "options": [
-                            "asks sometimes",
-                            "sometimes asks",
-                            "ask sometimes",
-                            "sometimes ask"
+                            "A. draws from",
+                            "B. steps in",
+                            "C. takes for granted",
+                            "D. pushes the barriers"
                         ],
-                        "answer": "sometimes asks",
-                        "answer_index": 1,
-                        "hint": "頻率副詞 \"sometimes\" 放在一般動詞 \"asks\" 之前。主詞為第三人稱單數，動詞需加 s。"
-                    },
-                    {
-                        "id": "m1-6-u5-q005",
-                        "question": "A: Does your brother _____ jump rope at night? B: Yes, he _____.",
-                        "options": [
-                            "often ; does often",
-                            "often ; usually does",
-                            "usually ; usually do",
-                            "sometimes ; sometimes is"
-                        ],
-                        "answer": "often ; usually does",
-                        "answer_index": 1,
-                        "hint": "前半句 \"jump rope\" 為一般動詞，頻率副詞放其前；後半段為簡答句，頻率副詞必須放在助動詞 \"does\" 之前。"
-                    },
-                    {
-                        "id": "m1-6-u5-q006",
-                        "question": "My sister is seldom sick. = My sister _____ sick very often.",
-                        "options": [
-                            "is never",
-                            "never is",
-                            "isn't",
-                            "doesn't"
-                        ],
-                        "answer": "isn't",
-                        "answer_index": 2,
-                        "hint": "\"seldom\" (很少) 帶有否定意味。等於「不常生病」；sick 是形容詞，搭配 be 動詞的否定 \"isn't\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q007",
-                        "question": "He trains hard from early morning to late evening. He _____ stops.",
-                        "options": [
-                            "usually",
-                            "often",
-                            "seldom",
-                            "always"
-                        ],
-                        "answer": "seldom",
-                        "answer_index": 2,
-                        "hint": "根據前句「他從早到晚努力訓練」，推論他「很少」停止，故選帶有否定意味的 \"seldom\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q008",
-                        "question": "Do they care about the environment? B: No, they _____.",
-                        "options": [
-                            "don't never",
-                            "never do",
-                            "do never",
-                            "never don't"
-                        ],
-                        "answer": "never do",
-                        "answer_index": 1,
-                        "hint": "簡答句中，頻率副詞 \"never\" 需放在助動詞 \"do\" 之前。且 never 本身已是否定詞，不可再與 don't 連用。"
-                    },
-                    {
-                        "id": "m1-6-u5-q009",
-                        "question": "I visit my grandparents in Tainan _____ a month.",
-                        "options": [
-                            "two times",
-                            "twice",
-                            "second",
-                            "twice times"
-                        ],
-                        "answer": "twice",
-                        "answer_index": 1,
-                        "hint": "表達「兩次」有專用單字 \"twice\"，寫法為「次數 + 時間」，即 twice a month。"
-                    },
-                    {
-                        "id": "m1-6-u5-q010",
-                        "question": "Mr. Wu _____ gets hurt during the games because he is very careful.",
-                        "options": [
-                            "seldom",
-                            "always",
-                            "often",
-                            "usually"
-                        ],
-                        "answer": "seldom",
+                        "answer": "A",
                         "answer_index": 0,
-                        "hint": "後句說他非常小心，因此推論他在比賽期間「很少」受傷 (seldom gets hurt)。"
+                        "hint": "draw from 可表示創作「取材自」。"
                     },
                     {
-                        "id": "m1-6-u5-q011",
-                        "question": "We _____ cheer for our school team on weekends. We never miss a game!",
+                        "id": "h2-6-u5-q006",
+                        "question": "Many scientific terms _____ Greek or Latin.",
                         "options": [
-                            "never",
-                            "sometimes",
-                            "seldom",
-                            "always"
+                            "A. are responsive to",
+                            "B. derive from",
+                            "C. step into",
+                            "D. take as a given"
                         ],
-                        "answer": "always",
+                        "answer": "B",
+                        "answer_index": 1,
+                        "hint": "derive from 表示「源自；衍生自」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q007",
+                        "question": "The movie is _____ a true narrative about an activist.",
+                        "options": [
+                            "A. drawn up",
+                            "B. pushed on",
+                            "C. based on",
+                            "D. stepped in"
+                        ],
+                        "answer": "C",
+                        "answer_index": 2,
+                        "hint": "be based on + N 表示「以……為基礎」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q008",
+                        "question": "The leader _____ her experience to mediate the dispute.",
+                        "options": [
+                            "A. took",
+                            "B. stepped",
+                            "C. manufactured",
+                            "D. drew on"
+                        ],
+                        "answer": "D",
                         "answer_index": 3,
-                        "hint": "後句提到「我們從不錯過任何一場比賽」，代表他們「總是」(always) 會為校隊歡呼。"
+                        "hint": "draw on/upon + N 表示「利用；憑藉」。"
                     },
                     {
-                        "id": "m1-6-u5-q012",
-                        "question": "A: How often do you get sick? B: _____. I exercise every day.",
+                        "id": "h2-6-u5-q009",
+                        "question": "The committee will _____ a new plan for the event.",
                         "options": [
-                            "Once",
-                            "Sometimes",
-                            "Never",
-                            "Usually"
+                            "A. draw up",
+                            "B. derive from",
+                            "C. be rooted in",
+                            "D. take for granted"
                         ],
-                        "answer": "Never",
-                        "answer_index": 2,
-                        "hint": "回答者說每天運動，由此判斷生病的頻率極低，故選 \"Never\" (從不)。"
-                    },
-                    {
-                        "id": "m1-6-u5-q013",
-                        "question": "The senior high school students _____ their homework on time.",
-                        "options": [
-                            "always finishes",
-                            "finish always",
-                            "always finish",
-                            "are always finish"
-                        ],
-                        "answer": "always finish",
-                        "answer_index": 2,
-                        "hint": "主詞 \"students\" 為複數，動詞用原形。頻率副詞 \"always\" 放在一般動詞 \"finish\" 之前。"
-                    },
-                    {
-                        "id": "m1-6-u5-q014",
-                        "question": "A: How often does the swimming team train? B: They train _____ two weeks.",
-                        "options": [
-                            "every",
-                            "in",
-                            "on",
-                            "for"
-                        ],
-                        "answer": "every",
+                        "answer": "A",
                         "answer_index": 0,
-                        "hint": "表達「每兩週」的寫法為 \"every + 數字 + 複數名詞\"，即 \"every two weeks\"。"
+                        "hint": "draw up + N 表示「草擬；制定」。"
                     },
                     {
-                        "id": "m1-6-u5-q015",
-                        "question": "A: Are you _____ tired after the tug of war? B: Yes, sometimes.",
+                        "id": "h2-6-u5-q010",
+                        "question": "The artist likes to _____ of visual design.",
                         "options": [
-                            "often",
-                            "seldom",
-                            "never",
-                            "be"
+                            "A. step into",
+                            "B. push the boundaries",
+                            "C. draw up",
+                            "D. be responsive to"
                         ],
-                        "answer": "often",
-                        "answer_index": 0,
-                        "hint": "tired 是形容詞，搭配 be 動詞。頻率副詞放在 be 動詞之後，主詞之後，詢問「你時常覺得累嗎？」。"
+                        "answer": "B",
+                        "answer_index": 1,
+                        "hint": "push the boundaries 表示「突破界限」。"
                     },
                     {
-                        "id": "m1-6-u5-q016",
-                        "question": "Does the coach _____ ask you another question?",
+                        "id": "h2-6-u5-q011",
+                        "question": "The director _____ by mixing comedy with serious mourning.",
                         "options": [
-                            "never",
-                            "seldom",
-                            "doesn't",
-                            "sometimes"
+                            "A. took it for granted",
+                            "B. stepped into",
+                            "C. pushed the envelope",
+                            "D. derived from"
                         ],
-                        "answer": "sometimes",
+                        "answer": "C",
+                        "answer_index": 2,
+                        "hint": "push the envelope 表示「突破常規」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q012",
+                        "question": "The athlete trained hard to _____ of physical strength.",
+                        "options": [
+                            "A. draw from",
+                            "B. take as a given",
+                            "C. be based on",
+                            "D. push the limits"
+                        ],
+                        "answer": "D",
                         "answer_index": 3,
-                        "hint": "疑問句中，頻率副詞 \"sometimes\" 放在主詞與一般動詞 \"ask\" 之間。"
+                        "hint": "push the limits 表示「突破極限」。"
                     },
                     {
-                        "id": "m1-6-u5-q017",
-                        "question": "A: Does your brother win the trophy? B: No, he _____.",
+                        "id": "h2-6-u5-q013",
+                        "question": "The program hopes to _____ between poor students and good education.",
                         "options": [
-                            "seldom does",
-                            "does seldom",
-                            "doesn't seldom",
-                            "seldom doesn't"
+                            "A. push the barriers",
+                            "B. take it for granted",
+                            "C. draw up",
+                            "D. be rooted in"
                         ],
-                        "answer": "seldom does",
+                        "answer": "A",
                         "answer_index": 0,
-                        "hint": "簡答句中，頻率副詞放在助動詞 (does) 之前。且 \"seldom\" 不可與否定詞 (not) 連用。"
+                        "hint": "push the barriers 表示「打破障礙」。"
                     },
                     {
-                        "id": "m1-6-u5-q018",
-                        "question": "We wash our sports uniforms _____ a week.",
+                        "id": "h2-6-u5-q014",
+                        "question": "We should never _____ our parents' support.",
                         "options": [
-                            "one",
-                            "first",
-                            "once",
-                            "once times"
+                            "A. step into",
+                            "B. take for granted",
+                            "C. draw from",
+                            "D. be responsive to"
                         ],
-                        "answer": "once",
+                        "answer": "B",
+                        "answer_index": 1,
+                        "hint": "take sb/sth for granted 表示「把……視為理所當然」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q015",
+                        "question": "Many people _____ technology will always make life easier.",
+                        "options": [
+                            "A. draw up that",
+                            "B. step in that",
+                            "C. take it for granted that",
+                            "D. push the limits that"
+                        ],
+                        "answer": "C",
                         "answer_index": 2,
-                        "hint": "表達「一次」的專用單字為 \"once\"，寫法為 once a week (一週一次)。"
+                        "hint": "take it for granted that 後面接完整子句。"
                     },
                     {
-                        "id": "m1-6-u5-q019",
-                        "question": "They play sports in the park _____ month.",
+                        "id": "h2-6-u5-q016",
+                        "question": "Do not _____ victory _____ before the final match ends.",
                         "options": [
-                            "every",
-                            "twice",
-                            "one",
-                            "each"
+                            "A. draw; up",
+                            "B. step; in",
+                            "C. push; barriers",
+                            "D. take; as a given"
                         ],
-                        "answer": "every",
-                        "answer_index": 0,
-                        "hint": "month 是單數名詞，前方用 \"every\" (每個)，\"every month\" 即為每個月。"
-                    },
-                    {
-                        "id": "m1-6-u5-q020",
-                        "question": "The boy _____ cares about his grades. He never studies and plays games all day.",
-                        "options": [
-                            "always",
-                            "usually",
-                            "often",
-                            "seldom"
-                        ],
-                        "answer": "seldom",
+                        "answer": "D",
                         "answer_index": 3,
-                        "hint": "後句說他從不讀書且整天打電動，推論他「很少」(seldom) 關心自己的成績。"
+                        "hint": "take sth as a given 表示「把某事視為既定事實」。"
                     },
                     {
-                        "id": "m1-6-u5-q021",
-                        "question": "A: How often does the reporter visit the winning team? B: _____.",
+                        "id": "h2-6-u5-q017",
+                        "question": "When the dispute became serious, the principal had to _____.",
                         "options": [
-                            "On time",
-                            "Three times a year",
-                            "Very much",
-                            "For a week"
+                            "A. step in",
+                            "B. draw from",
+                            "C. derive from",
+                            "D. push the envelope"
                         ],
-                        "answer": "Three times a year",
+                        "answer": "A",
+                        "answer_index": 0,
+                        "hint": "step in 表示「介入；出面處理」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q018",
+                        "question": "After the coach quit, Mina _____ the role of team leader.",
+                        "options": [
+                            "A. pushed the limits",
+                            "B. stepped into",
+                            "C. was rooted in",
+                            "D. took it for granted"
+                        ],
+                        "answer": "B",
                         "answer_index": 1,
-                        "hint": "針對 How often 的回答，必須是表示頻率的詞組，如 \"Three times a year\"。"
+                        "hint": "step into + N 表示「接手；開始擔任」。"
                     },
                     {
-                        "id": "m1-6-u5-q022",
-                        "question": "A: Do you usually go to bed early? B: Yes, I _____.",
+                        "id": "h2-6-u5-q019",
+                        "question": "The animal's _____ surprised the researchers.",
                         "options": [
-                            "always go",
-                            "do usually",
-                            "usually do",
-                            "am usually"
+                            "A. mechanical",
+                            "B. subtle",
+                            "C. intelligence",
+                            "D. visual"
                         ],
-                        "answer": "usually do",
+                        "answer": "C",
                         "answer_index": 2,
-                        "hint": "簡答句中，頻率副詞 \"usually\" 需放在助動詞 \"do\" 之前。"
+                        "hint": "intelligence 是名詞，表示「智力；智慧」。"
                     },
                     {
-                        "id": "m1-6-u5-q023",
-                        "question": "Hard work always _____. You will win the game next time!",
+                        "id": "h2-6-u5-q020",
+                        "question": "The song made everyone feel a little _____.",
                         "options": [
-                            "pays off",
-                            "pay off",
-                            "pays out",
-                            "to pay off"
+                            "A. solely",
+                            "B. strategic",
+                            "C. cognitive",
+                            "D. sentimental"
                         ],
-                        "answer": "pays off",
-                        "answer_index": 0,
-                        "hint": "\"Hard work\" 視為不可數名詞，動詞 pay 需加 s。片語 \"pay off\" 意為「得到回報」。"
-                    },
-                    {
-                        "id": "m1-6-u5-q024",
-                        "question": "The athlete trains hard. He _____ gives up, so he wins the trophy.",
-                        "options": [
-                            "never",
-                            "usually",
-                            "always",
-                            "often"
-                        ],
-                        "answer": "never",
-                        "answer_index": 0,
-                        "hint": "努力訓練且贏得獎盃，推論他「從不」(never) 放棄。"
-                    },
-                    {
-                        "id": "m1-6-u5-q025",
-                        "question": "A: _____ does Arthur swim? B: Every day.",
-                        "options": [
-                            "How much",
-                            "How long",
-                            "How often",
-                            "When"
-                        ],
-                        "answer": "How often",
-                        "answer_index": 2,
-                        "hint": "根據回答 \"Every day\"，詢問頻率需用 \"How often\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q026",
-                        "question": "The students are _____ late for the tug of war game. They are always early.",
-                        "options": [
-                            "often",
-                            "always",
-                            "usually",
-                            "never"
-                        ],
-                        "answer": "never",
+                        "answer": "D",
                         "answer_index": 3,
-                        "hint": "後半句提到他們「總是提早到」，可以推論他們「從不」(never) 遲到。頻率副詞 never 放在 be 動詞 are 之後。"
+                        "hint": "sentimental 表示「感傷的；多愁善感的」。"
                     },
                     {
-                        "id": "m1-6-u5-q027",
-                        "question": "A: _____ does your brother win a trophy? B: Once a year.",
+                        "id": "h2-6-u5-q021",
+                        "question": "The game helps children develop _____ skills.",
                         "options": [
-                            "How much",
-                            "How long",
-                            "How often",
-                            "What time"
+                            "A. cognitive",
+                            "B. mourning",
+                            "C. rival",
+                            "D. herd"
                         ],
-                        "answer": "How often",
-                        "answer_index": 2,
-                        "hint": "回答是 \"Once a year\" (一年一次)，表示頻率，所以問句必須使用 \"How often\" (多久一次 / 多常)。"
-                    },
-                    {
-                        "id": "m1-6-u5-q028",
-                        "question": "He seldom eats fast food. = He doesn't _____ eat fast food.",
-                        "options": [
-                            "often",
-                            "never",
-                            "seldom",
-                            "always"
-                        ],
-                        "answer": "often",
+                        "answer": "A",
                         "answer_index": 0,
-                        "hint": "\"seldom\" (很少) 意思接近「不常」，因此可以改寫為 \"doesn't often\"。注意 never 和 seldom 不能與 don't/doesn't 連用。"
+                        "hint": "cognitive skills 表示「認知能力」。"
                     },
                     {
-                        "id": "m1-6-u5-q029",
-                        "question": "A: Do you usually do your homework at night? B: No, I _____.",
+                        "id": "h2-6-u5-q022",
+                        "question": "Love and justice are _____ ideas, so examples can help students understand them.",
                         "options": [
-                            "don't never",
-                            "never do",
-                            "usually don't",
-                            "do never"
+                            "A. mechanical",
+                            "B. abstract",
+                            "C. exceptional",
+                            "D. streamlined"
                         ],
-                        "answer": "never do",
+                        "answer": "B",
                         "answer_index": 1,
-                        "hint": "簡答句中，頻率副詞必須放在助動詞 (do) 的前面。選項 (A) 的 never 不能配否定詞；(B) never do 代表「我從不這麼做」。"
+                        "hint": "abstract 表示「抽象的」。"
                     },
                     {
-                        "id": "m1-6-u5-q030",
-                        "question": "My brother _____ gets sick because he jumps rope every day.",
+                        "id": "h2-6-u5-q023",
+                        "question": "The robot uses a _____ system to recognize human voices.",
                         "options": [
-                            "often",
-                            "always",
-                            "seldom",
-                            "usually"
+                            "A. sentimental",
+                            "B. solely",
+                            "C. sophisticated",
+                            "D. prolonged"
                         ],
-                        "answer": "seldom",
+                        "answer": "C",
                         "answer_index": 2,
-                        "hint": "後半句提到「他每天跳繩」，表示身體應該很健康，所以推論他「很少」(seldom) 生病。"
+                        "hint": "sophisticated 表示「複雜精密的」。"
                     },
                     {
-                        "id": "m1-6-u5-q031",
-                        "question": "A: _____ do they practice for the sport? B: Every weekend.",
+                        "id": "h2-6-u5-q024",
+                        "question": "Bright colors became the artist's _____ style.",
                         "options": [
-                            "How long",
-                            "How many",
-                            "How often",
-                            "When"
+                            "A. dispute",
+                            "B. empathy",
+                            "C. exhaustion",
+                            "D. signature"
                         ],
-                        "answer": "How often",
-                        "answer_index": 2,
-                        "hint": "根據回答 \"Every weekend\" (每週末)，詢問頻率需用 \"How often\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q032",
-                        "question": "The coach is _____ angry when we don't put effort into the game.",
-                        "options": [
-                            "never",
-                            "seldom",
-                            "always",
-                            "sometimes is"
-                        ],
-                        "answer": "always",
-                        "answer_index": 2,
-                        "hint": "當我們不努力投入比賽時，教練「總是」(always) 會生氣。頻率副詞放在 be 動詞 is 之後。"
-                    },
-                    {
-                        "id": "m1-6-u5-q033",
-                        "question": "The good athlete _____ gives up easily, even when the game is hard.",
-                        "options": [
-                            "never",
-                            "often",
-                            "always",
-                            "usually"
-                        ],
-                        "answer": "never",
-                        "answer_index": 0,
-                        "hint": "好的運動員即使比賽很艱難也「從不」(never) 輕易放棄。符合本課主旨 \"Athletes Never Give Up\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q034",
-                        "question": "She cares about her grades, so she _____ studies hard.",
-                        "options": [
-                            "never",
-                            "always",
-                            "seldom",
-                            "doesn't"
-                        ],
-                        "answer": "always",
-                        "answer_index": 1,
-                        "hint": "前面提到她很在乎成績，因此可以推論她「總是」(always) 認真讀書。"
-                    },
-                    {
-                        "id": "m1-6-u5-q035",
-                        "question": "A: Does he sometimes swim in the pool? B: Yes, he _____.",
-                        "options": [
-                            "does sometimes",
-                            "sometimes does",
-                            "swims sometimes",
-                            "sometimes"
-                        ],
-                        "answer": "sometimes does",
-                        "answer_index": 1,
-                        "hint": "簡答句中，頻率副詞必須置於助動詞 does 之「前」，故選 \"sometimes does\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q036",
-                        "question": "I visit my uncle _____ two months.",
-                        "options": [
-                            "each",
-                            "for",
-                            "every",
-                            "once"
-                        ],
-                        "answer": "every",
-                        "answer_index": 2,
-                        "hint": "表示「每兩個月」，寫法為 \"every + 數字 + 複數名詞\"，故填入 \"every\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q037",
-                        "question": "Mr. Lin _____ notices the mistakes in my homework. He is a careful teacher.",
-                        "options": [
-                            "usually",
-                            "never",
-                            "seldom",
-                            "isn't"
-                        ],
-                        "answer": "usually",
-                        "answer_index": 0,
-                        "hint": "林老師是個細心的老師，所以他「通常」(usually) 會注意到作業裡的錯誤。"
-                    },
-                    {
-                        "id": "m1-6-u5-q038",
-                        "question": "A: How often do you wash the dog? B: _____.",
-                        "options": [
-                            "In the morning",
-                            "On weekends",
-                            "Twice a month",
-                            "For an hour"
-                        ],
-                        "answer": "Twice a month",
-                        "answer_index": 2,
-                        "hint": "回答 How often 的問句需要有明確的頻率，\"Twice a month\" (一個月兩次) 符合要求。"
-                    },
-                    {
-                        "id": "m1-6-u5-q039",
-                        "question": "They put no effort into the game, so they _____ win.",
-                        "options": [
-                            "seldom",
-                            "always",
-                            "often",
-                            "usually"
-                        ],
-                        "answer": "seldom",
-                        "answer_index": 0,
-                        "hint": "他們沒有為了比賽付出努力 (put no effort)，所以「很少」(seldom) 贏。"
-                    },
-                    {
-                        "id": "m1-6-u5-q040",
-                        "question": "_____ does the reporter ask you questions?",
-                        "options": [
-                            "How old",
-                            "How often",
-                            "How much",
-                            "How many"
-                        ],
-                        "answer": "How often",
-                        "answer_index": 1,
-                        "hint": "詢問動作發生的頻率「記者多常問你問題？」，使用 \"How often\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q041",
-                        "question": "A: Are you sometimes sick during winter? B: No, I _____.",
-                        "options": [
-                            "never do",
-                            "never am",
-                            "am never",
-                            "never"
-                        ],
-                        "answer": "never am",
-                        "answer_index": 1,
-                        "hint": "簡答句中，頻率副詞必須放在 be 動詞 am 的「前面」，所以是 \"never am\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q042",
-                        "question": "He _____ gets hurt when he plays basketball. He is very careful.",
-                        "options": [
-                            "seldom",
-                            "always",
-                            "usually",
-                            "often"
-                        ],
-                        "answer": "seldom",
-                        "answer_index": 0,
-                        "hint": "因為他很小心 (very careful)，所以打籃球時「很少」(seldom) 受傷。"
-                    },
-                    {
-                        "id": "m1-6-u5-q043",
-                        "question": "The boys play basketball in the park _____ weekends.",
-                        "options": [
-                            "at",
-                            "in",
-                            "on",
-                            "to"
-                        ],
-                        "answer": "on",
-                        "answer_index": 2,
-                        "hint": "表示「每逢週末 / 在週末」，介系詞搭配 on，片語為 \"on weekends\"。"
-                    },
-                    {
-                        "id": "m1-6-u5-q044",
-                        "question": "A: Does your mother usually cook dinner? B: Yes, she _____.",
-                        "options": [
-                            "usually does",
-                            "does usually",
-                            "usually cooks",
-                            "usually is"
-                        ],
-                        "answer": "usually does",
-                        "answer_index": 0,
-                        "hint": "簡答句，頻率副詞 usually 放在助動詞 does 之前。"
-                    },
-                    {
-                        "id": "m1-6-u5-q045",
-                        "question": "They _____ stop practicing before 8 p.m. They work very hard.",
-                        "options": [
-                            "usually",
-                            "seldom",
-                            "always",
-                            "often"
-                        ],
-                        "answer": "seldom",
-                        "answer_index": 1,
-                        "hint": "他們非常努力，推論他們「很少」(seldom) 在晚上八點前停止練習。"
-                    },
-                    {
-                        "id": "m1-6-u5-q046",
-                        "question": "A: How often do you clean your room? B: _____.",
-                        "options": [
-                            "Every morning",
-                            "On time",
-                            "Tomorrow",
-                            "Yes, I do"
-                        ],
-                        "answer": "Every morning",
-                        "answer_index": 0,
-                        "hint": "How often 需要回答頻率，\"Every morning\" (每天早上) 可用來表達頻率。"
-                    },
-                    {
-                        "id": "m1-6-u5-q047",
-                        "question": "My parents are _____ busy from early morning to late evening.",
-                        "options": [
-                            "never",
-                            "seldom",
-                            "sometimes",
-                            "always"
-                        ],
-                        "answer": "always",
+                        "answer": "D",
                         "answer_index": 3,
-                        "hint": "從清晨到深夜都在忙碌，表示「總是」(always) 很忙。"
+                        "hint": "signature 作形容詞時可表示「標誌性的；招牌的」。"
                     },
                     {
-                        "id": "m1-6-u5-q048",
-                        "question": "A: Does Peter often jump rope? B: No, he _____.",
+                        "id": "h2-6-u5-q025",
+                        "question": "The factory will _____ fewer plastic products next year.",
                         "options": [
-                            "seldom does",
-                            "doesn't seldom",
-                            "seldom is",
-                            "never doesn't"
+                            "A. manufacture",
+                            "B. manifest",
+                            "C. portray",
+                            "D. mediate"
                         ],
-                        "answer": "seldom does",
+                        "answer": "A",
                         "answer_index": 0,
-                        "hint": "簡答句，頻率副詞 seldom 放在助動詞 does 之前；且 seldom 本身具否定含意，不可再加 not，故 (A) 正確。"
+                        "hint": "manufacture 表示「製造；生產」。"
                     },
                     {
-                        "id": "m1-6-u5-q049",
-                        "question": "It is a good habit to _____ be on time.",
+                        "id": "h2-6-u5-q026",
+                        "question": "The old clock stopped because of a _____ problem.",
                         "options": [
-                            "never",
-                            "always",
-                            "seldom",
-                            "not"
+                            "A. sentimental",
+                            "B. mechanical",
+                            "C. influential",
+                            "D. sustainable"
                         ],
-                        "answer": "always",
+                        "answer": "B",
                         "answer_index": 1,
-                        "hint": "準時是個好習慣，因此應該「總是」(always) 準時。"
+                        "hint": "mechanical 表示「機械的」。"
                     },
                     {
-                        "id": "m1-6-u5-q050",
-                        "question": "Hard work pays off. The team _____ wins the tug of war.",
+                        "id": "h2-6-u5-q027",
+                        "question": "A nurse needs both skill and _____ when caring for patients.",
                         "options": [
-                            "never",
-                            "seldom",
-                            "often",
-                            "doesn't"
+                            "A. fantasy",
+                            "B. comedy",
+                            "C. empathy",
+                            "D. viewer"
                         ],
-                        "answer": "often",
+                        "answer": "C",
                         "answer_index": 2,
-                        "hint": "努力會有回報，所以隊伍「時常」(often) 贏得拔河比賽。"
+                        "hint": "empathy 表示「同理心」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q028",
+                        "question": "The country was in _____ after the great leader died.",
+                        "options": [
+                            "A. innovation",
+                            "B. emphasis",
+                            "C. perspective",
+                            "D. mourning"
+                        ],
+                        "answer": "D",
+                        "answer_index": 3,
+                        "hint": "mourning 表示「哀悼；悲痛」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q029",
+                        "question": "The student showed _____ talent in math.",
+                        "options": [
+                            "A. exceptional",
+                            "B. solely",
+                            "C. visual",
+                            "D. prolonged"
+                        ],
+                        "answer": "A",
+                        "answer_index": 0,
+                        "hint": "exceptional 表示「非凡的；卓越的」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q030",
+                        "question": "A _____ of cattle moved across the field.",
+                        "options": [
+                            "A. rival",
+                            "B. herd",
+                            "C. comedy",
+                            "D. narrative"
+                        ],
+                        "answer": "B",
+                        "answer_index": 1,
+                        "hint": "herd 表示「獸群；畜群」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q031",
+                        "question": "The coach made a _____ decision during the final minute.",
+                        "options": [
+                            "A. sentimental",
+                            "B. abstract",
+                            "C. strategic",
+                            "D. subtle"
+                        ],
+                        "answer": "C",
+                        "answer_index": 2,
+                        "hint": "strategic 表示「策略性的；戰略的」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q032",
+                        "question": "The company lowered its prices to compete with its _____.",
+                        "options": [
+                            "A. viewer",
+                            "B. herd",
+                            "C. activist",
+                            "D. rival"
+                        ],
+                        "answer": "D",
+                        "answer_index": 3,
+                        "hint": "rival 表示「競爭對手」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q033",
+                        "question": "The study _____ the importance of sleep.",
+                        "options": [
+                            "A. highlights",
+                            "B. manufactures",
+                            "C. mediates",
+                            "D. resolves"
+                        ],
+                        "answer": "A",
+                        "answer_index": 0,
+                        "hint": "highlight 表示「強調；凸顯」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q034",
+                        "question": "Fear may _____ itself as anger.",
+                        "options": [
+                            "A. tackle",
+                            "B. manifest",
+                            "C. portray",
+                            "D. draw up"
+                        ],
+                        "answer": "B",
+                        "answer_index": 1,
+                        "hint": "manifest 表示「顯現；表現出」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q035",
+                        "question": "The writer became _____ in modern fantasy.",
+                        "options": [
+                            "A. mechanical",
+                            "B. streamlined",
+                            "C. influential",
+                            "D. prolonged"
+                        ],
+                        "answer": "C",
+                        "answer_index": 2,
+                        "hint": "influential 表示「有影響力的」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q036",
+                        "question": "The novel has a moving _____ about friendship.",
+                        "options": [
+                            "A. rival",
+                            "B. dispute",
+                            "C. herd",
+                            "D. narrative"
+                        ],
+                        "answer": "D",
+                        "answer_index": 3,
+                        "hint": "narrative 表示「敘述；故事」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q037",
+                        "question": "The actor will _____ a young activist in the film.",
+                        "options": [
+                            "A. portray",
+                            "B. derive",
+                            "C. highlight",
+                            "D. manufacture"
+                        ],
+                        "answer": "A",
+                        "answer_index": 0,
+                        "hint": "portray 表示「描述；描繪；飾演」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q038",
+                        "question": "The ending makes each _____ think about justice.",
+                        "options": [
+                            "A. rival",
+                            "B. viewer",
+                            "C. herd",
+                            "D. dispute"
+                        ],
+                        "answer": "B",
+                        "answer_index": 1,
+                        "hint": "viewer 表示「觀眾」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q039",
+                        "question": "The singer has a _____ voice that is easy to recognize.",
+                        "options": [
+                            "A. cognitive",
+                            "B. solely",
+                            "C. distinctive",
+                            "D. prolonged"
+                        ],
+                        "answer": "C",
+                        "answer_index": 2,
+                        "hint": "distinctive 表示「獨特的；有特色的」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q040",
+                        "question": "The designer cares about both sound and _____ effects.",
+                        "options": [
+                            "A. sentimental",
+                            "B. strategic",
+                            "C. exceptional",
+                            "D. visual"
+                        ],
+                        "answer": "D",
+                        "answer_index": 3,
+                        "hint": "visual 表示「視覺的」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q041",
+                        "question": "There was only a _____ difference between the two designs.",
+                        "options": [
+                            "A. subtle",
+                            "B. mechanical",
+                            "C. prolonged",
+                            "D. solely"
+                        ],
+                        "answer": "A",
+                        "answer_index": 0,
+                        "hint": "subtle 表示「細微的；不易察覺的」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q042",
+                        "question": "The child loves stories about dragons and other works of _____.",
+                        "options": [
+                            "A. dispute",
+                            "B. fantasy",
+                            "C. emphasis",
+                            "D. exhaustion"
+                        ],
+                        "answer": "B",
+                        "answer_index": 1,
+                        "hint": "fantasy 表示「幻想；奇幻作品」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q043",
+                        "question": "A good _____ can make people laugh while showing serious problems.",
+                        "options": [
+                            "A. herd",
+                            "B. rival",
+                            "C. comedy",
+                            "D. activist"
+                        ],
+                        "answer": "C",
+                        "answer_index": 2,
+                        "hint": "comedy 表示「喜劇」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q044",
+                        "question": "The two sides finally agreed to _____ the dispute peacefully.",
+                        "options": [
+                            "A. manufacture",
+                            "B. portray",
+                            "C. manifest",
+                            "D. resolve"
+                        ],
+                        "answer": "D",
+                        "answer_index": 3,
+                        "hint": "resolve 表示「解決；下定決心」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q045",
+                        "question": "The company created a _____ process to save time.",
+                        "options": [
+                            "A. streamlined",
+                            "B. sentimental",
+                            "C. abstract",
+                            "D. visual"
+                        ],
+                        "answer": "A",
+                        "answer_index": 0,
+                        "hint": "streamlined 表示「精簡高效的」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q046",
+                        "question": "From my _____, the plan is too risky.",
+                        "options": [
+                            "A. comedy",
+                            "B. perspective",
+                            "C. herd",
+                            "D. mourning"
+                        ],
+                        "answer": "B",
+                        "answer_index": 1,
+                        "hint": "perspective 表示「觀點；視角」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q047",
+                        "question": "The mayor promised to _____ the problem of traffic.",
+                        "options": [
+                            "A. mediate",
+                            "B. portray",
+                            "C. tackle",
+                            "D. manifest"
+                        ],
+                        "answer": "C",
+                        "answer_index": 2,
+                        "hint": "tackle 表示「處理；應對」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q048",
+                        "question": "Patience is an important _____ of a good teacher.",
+                        "options": [
+                            "A. innovation",
+                            "B. comedy",
+                            "C. rival",
+                            "D. characteristic"
+                        ],
+                        "answer": "D",
+                        "answer_index": 3,
+                        "hint": "characteristic 作名詞時表示「特徵」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q049",
+                        "question": "The invention was a major _____ in medical technology.",
+                        "options": [
+                            "A. innovation",
+                            "B. exhaustion",
+                            "C. mourning",
+                            "D. viewer"
+                        ],
+                        "answer": "A",
+                        "answer_index": 0,
+                        "hint": "innovation 表示「創新」。"
+                    },
+                    {
+                        "id": "h2-6-u5-q050",
+                        "question": "The project puts special _____ on sustainable design.",
+                        "options": [
+                            "A. dispute",
+                            "B. emphasis",
+                            "C. fantasy",
+                            "D. rival"
+                        ],
+                        "answer": "B",
+                        "answer_index": 1,
+                        "hint": "emphasis 表示「強調；重點」。"
                     }
                 ]
             },
             "scrambles": {
                 "vocab": [
                     {
-                        "id": "m1-6-u5-sv001",
-                        "vocab_id": "m1-6-u5-v001",
-                        "sentence": "He is a senior high school student.",
-                        "sentence_chinese": "他是一名高中生。"
+                        "id": "h2-6-u5-sv001",
+                        "vocab_id": "h2-6-u5-v001",
+                        "sentence": "Elephants show remarkable intelligence in responding to danger.",
+                        "sentence_chinese": "大象在因應危險時展現出驚人的智慧。"
                     },
                     {
-                        "id": "m1-6-u5-sv002",
-                        "vocab_id": "m1-6-u5-v002",
-                        "sentence": "We won the tug of war.",
-                        "sentence_chinese": "我們贏了拔河比賽。"
+                        "id": "h2-6-u5-sv002",
+                        "vocab_id": "h2-6-u5-v002",
+                        "sentence": "The old photograph made my grandfather sentimental.",
+                        "sentence_chinese": "那張老照片讓我祖父變得很感傷。"
                     },
                     {
-                        "id": "m1-6-u5-sv003",
-                        "vocab_id": "m1-6-u5-v003",
-                        "sentence": "The reporter is asking questions.",
-                        "sentence_chinese": "那位記者正在發問。"
+                        "id": "h2-6-u5-sv003",
+                        "vocab_id": "h2-6-u5-v003",
+                        "sentence": "Reading improves students' cognitive skills over time.",
+                        "sentence_chinese": "閱讀會隨著時間提升學生的認知能力。"
                     },
                     {
-                        "id": "m1-6-u5-sv004",
-                        "vocab_id": "m1-6-u5-v004",
-                        "sentence": "Can I ask you a question?",
-                        "sentence_chinese": "我可以問你一個問題嗎？"
+                        "id": "h2-6-u5-sv004",
+                        "vocab_id": "h2-6-u5-v004",
+                        "sentence": "The teacher used pictures to explain an abstract idea.",
+                        "sentence_chinese": "老師用圖片來解釋一個抽象的概念。"
                     },
                     {
-                        "id": "m1-6-u5-sv005",
-                        "vocab_id": "m1-6-u5-v005",
-                        "sentence": "That is a good question.",
-                        "sentence_chinese": "那是個好問題。"
+                        "id": "h2-6-u5-sv005",
+                        "vocab_id": "h2-6-u5-v005",
+                        "sentence": "Modern cameras use sophisticated systems to capture clear images.",
+                        "sentence_chinese": "現代相機使用複雜精密的系統來拍攝清晰影像。"
                     },
                     {
-                        "id": "m1-6-u5-sv006",
-                        "vocab_id": "m1-6-u5-v006",
-                        "sentence": "I need another pen.",
-                        "sentence_chinese": "我需要另一枝筆。"
+                        "id": "h2-6-u5-sv006",
+                        "vocab_id": "h2-6-u5-v006",
+                        "sentence": "The director is famous for his signature visual style.",
+                        "sentence_chinese": "那位導演以他標誌性的視覺風格聞名。"
                     },
                     {
-                        "id": "m1-6-u5-sv007",
-                        "vocab_id": "m1-6-u5-v007",
-                        "sentence": "They want to win the game.",
-                        "sentence_chinese": "他們想要贏得比賽。"
+                        "id": "h2-6-u5-sv007",
+                        "vocab_id": "h2-6-u5-v007",
+                        "sentence": "The company plans to manufacture electric bikes next year.",
+                        "sentence_chinese": "那家公司計畫明年生產電動自行車。"
                     },
                     {
-                        "id": "m1-6-u5-sv008",
-                        "vocab_id": "m1-6-u5-v008",
-                        "sentence": "I often read books at night.",
-                        "sentence_chinese": "我時常在晚上看書。"
+                        "id": "h2-6-u5-sv008",
+                        "vocab_id": "h2-6-u5-v008",
+                        "sentence": "A mechanical arm helped workers move heavy boxes.",
+                        "sentence_chinese": "一隻機械手臂協助工人搬運重箱子。"
                     },
                     {
-                        "id": "m1-6-u5-sv009",
-                        "vocab_id": "m1-6-u5-v009",
-                        "sentence": "Athletes train every day.",
-                        "sentence_chinese": "運動員每天訓練。"
+                        "id": "h2-6-u5-sv009",
+                        "vocab_id": "h2-6-u5-v009",
+                        "sentence": "A good leader listens with empathy before making a decision.",
+                        "sentence_chinese": "好的領導者在做決定前會帶著同理心傾聽。"
                     },
                     {
-                        "id": "m1-6-u5-sv010",
-                        "vocab_id": "m1-6-u5-v010",
-                        "sentence": "I brush my teeth twice a day.",
-                        "sentence_chinese": "我每天刷牙兩次。"
+                        "id": "h2-6-u5-sv010",
+                        "vocab_id": "h2-6-u5-v010",
+                        "sentence": "The whole village was in mourning after the accident.",
+                        "sentence_chinese": "事故發生後，整個村莊都陷入哀悼。"
                     },
                     {
-                        "id": "m1-6-u5-sv011",
-                        "vocab_id": "m1-6-u5-v011",
-                        "sentence": "Each student has a book.",
-                        "sentence_chinese": "每個學生都有一本書。"
+                        "id": "h2-6-u5-sv011",
+                        "vocab_id": "h2-6-u5-v011",
+                        "sentence": "Her exceptional memory helped her learn several languages.",
+                        "sentence_chinese": "她卓越的記憶力幫助她學會好幾種語言。"
                     },
                     {
-                        "id": "m1-6-u5-sv012",
-                        "vocab_id": "m1-6-u5-v012",
-                        "sentence": "Did you finish your homework?",
-                        "sentence_chinese": "你完成作業了嗎？"
+                        "id": "h2-6-u5-sv012",
+                        "vocab_id": "h2-6-u5-v012",
+                        "sentence": "A herd of elephants moved slowly across the river.",
+                        "sentence_chinese": "一群大象緩慢地穿越河流。"
                     },
                     {
-                        "id": "m1-6-u5-sv013",
-                        "vocab_id": "m1-6-u5-v013",
-                        "sentence": "She never goes to bed late.",
-                        "sentence_chinese": "她從不晚睡。"
+                        "id": "h2-6-u5-sv013",
+                        "vocab_id": "h2-6-u5-v013",
+                        "sentence": "The team made a strategic choice to save energy for the final game.",
+                        "sentence_chinese": "那支隊伍做出策略性的選擇，為決賽保存體力。"
                     },
                     {
-                        "id": "m1-6-u5-sv014",
-                        "vocab_id": "m1-6-u5-v014",
-                        "sentence": "He seldom eats fast food.",
-                        "sentence_chinese": "他很少吃速食。"
+                        "id": "h2-6-u5-sv014",
+                        "vocab_id": "h2-6-u5-v014",
+                        "sentence": "Our biggest rival launched a new product this week.",
+                        "sentence_chinese": "我們最大的競爭對手本週推出了一項新產品。"
                     },
                     {
-                        "id": "m1-6-u5-sv015",
-                        "vocab_id": "m1-6-u5-v015",
-                        "sentence": "Sometimes we play baseball.",
-                        "sentence_chinese": "有時候我們會打棒球。"
+                        "id": "h2-6-u5-sv015",
+                        "vocab_id": "h2-6-u5-v015",
+                        "sentence": "The report highlights the need for sustainable farming.",
+                        "sentence_chinese": "這份報告凸顯了永續農業的需求。"
                     },
                     {
-                        "id": "m1-6-u5-sv016",
-                        "vocab_id": "m1-6-u5-v016",
-                        "sentence": "I usually get up early.",
-                        "sentence_chinese": "我通常很早起床。"
+                        "id": "h2-6-u5-sv016",
+                        "vocab_id": "h2-6-u5-v016",
+                        "sentence": "Stress can manifest itself in headaches or exhaustion.",
+                        "sentence_chinese": "壓力可能以頭痛或疲憊的形式表現出來。"
                     },
                     {
-                        "id": "m1-6-u5-sv017",
-                        "vocab_id": "m1-6-u5-v017",
-                        "sentence": "The sun always rises in the east.",
-                        "sentence_chinese": "太陽總是從東方升起。"
+                        "id": "h2-6-u5-sv017",
+                        "vocab_id": "h2-6-u5-v017",
+                        "sentence": "The book became influential among young activists.",
+                        "sentence_chinese": "這本書在年輕倡議者之間變得很有影響力。"
                     },
                     {
-                        "id": "m1-6-u5-sv018",
-                        "vocab_id": "m1-6-u5-v018",
-                        "sentence": "I visit my grandparents once a week.",
-                        "sentence_chinese": "我每週拜訪祖父母一次。"
+                        "id": "h2-6-u5-sv018",
+                        "vocab_id": "h2-6-u5-v018",
+                        "sentence": "The film presents a powerful narrative about family and courage.",
+                        "sentence_chinese": "這部電影呈現了一個關於家庭與勇氣的有力故事。"
                     },
                     {
-                        "id": "m1-6-u5-sv019",
-                        "vocab_id": "m1-6-u5-v019",
-                        "sentence": "She has a happy life.",
-                        "sentence_chinese": "她有著快樂的生活。"
+                        "id": "h2-6-u5-sv019",
+                        "vocab_id": "h2-6-u5-v019",
+                        "sentence": "The actor tried to portray the scientist as both brilliant and lonely.",
+                        "sentence_chinese": "那位演員試著把這位科學家描繪成既聰明又孤獨的人。"
                     },
                     {
-                        "id": "m1-6-u5-sv020",
-                        "vocab_id": "m1-6-u5-v020",
-                        "sentence": "He is a great athlete.",
-                        "sentence_chinese": "他是位偉大的運動員。"
+                        "id": "h2-6-u5-sv020",
+                        "vocab_id": "h2-6-u5-v020",
+                        "sentence": "Every viewer may understand the ending from a different perspective.",
+                        "sentence_chinese": "每位觀眾都可能從不同的視角理解結局。"
                     },
                     {
-                        "id": "m1-6-u5-sv021",
-                        "vocab_id": "m1-6-u5-v021",
-                        "sentence": "It is too early to leave.",
-                        "sentence_chinese": "現在離開太早了。"
+                        "id": "h2-6-u5-sv021",
+                        "vocab_id": "h2-6-u5-v021",
+                        "sentence": "The artist's distinctive colors make her paintings easy to recognize.",
+                        "sentence_chinese": "那位藝術家獨特的用色讓她的畫作很容易被認出。"
                     },
                     {
-                        "id": "m1-6-u5-sv022",
-                        "vocab_id": "m1-6-u5-v022",
-                        "sentence": "I like to swim in the pool.",
-                        "sentence_chinese": "我喜歡在泳池裡游泳。"
+                        "id": "h2-6-u5-sv022",
+                        "vocab_id": "h2-6-u5-v022",
+                        "sentence": "The museum uses visual displays to explain local history.",
+                        "sentence_chinese": "博物館使用視覺展示來說明地方歷史。"
                     },
                     {
-                        "id": "m1-6-u5-sv023",
-                        "vocab_id": "m1-6-u5-v023",
-                        "sentence": "He stayed home because he was sick.",
-                        "sentence_chinese": "他因為生病而待在家。"
+                        "id": "h2-6-u5-sv023",
+                        "vocab_id": "h2-6-u5-v023",
+                        "sentence": "There was a subtle change in her voice when she mentioned home.",
+                        "sentence_chinese": "當她提到家時，她的聲音出現了細微的變化。"
                     },
                     {
-                        "id": "m1-6-u5-sv024",
-                        "vocab_id": "m1-6-u5-v024",
-                        "sentence": "Please stop talking.",
-                        "sentence_chinese": "請停止說話。"
+                        "id": "h2-6-u5-sv024",
+                        "vocab_id": "h2-6-u5-v024",
+                        "sentence": "The fantasy novel draws from several old myths.",
+                        "sentence_chinese": "這本奇幻小說取材自幾個古老神話。"
                     },
                     {
-                        "id": "m1-6-u5-sv025",
-                        "vocab_id": "m1-6-u5-v025",
-                        "sentence": "Basketball is my favorite sport.",
-                        "sentence_chinese": "籃球是我最喜歡的運動。"
+                        "id": "h2-6-u5-sv025",
+                        "vocab_id": "h2-6-u5-v025",
+                        "sentence": "The comedy uses everyday problems to make viewers laugh.",
+                        "sentence_chinese": "這部喜劇用日常問題讓觀眾發笑。"
                     },
                     {
-                        "id": "m1-6-u5-sv026",
-                        "vocab_id": "m1-6-u5-v026",
-                        "sentence": "They care about the environment.",
-                        "sentence_chinese": "他們關心環境。"
+                        "id": "h2-6-u5-sv026",
+                        "vocab_id": "h2-6-u5-v026",
+                        "sentence": "The manager stepped in to resolve the dispute.",
+                        "sentence_chinese": "經理介入來解決這場糾紛。"
                     },
                     {
-                        "id": "m1-6-u5-sv027",
-                        "vocab_id": "m1-6-u5-v027",
-                        "sentence": "The winner gets a golden trophy.",
-                        "sentence_chinese": "贏家會獲得一個金獎盃。"
+                        "id": "h2-6-u5-sv027",
+                        "vocab_id": "h2-6-u5-v027",
+                        "sentence": "The new app has a streamlined design that saves users time.",
+                        "sentence_chinese": "這款新 App 有精簡高效的設計，可以節省使用者時間。"
                     },
                     {
-                        "id": "m1-6-u5-sv028",
-                        "vocab_id": "m1-6-u5-v028",
-                        "sentence": "Did you notice the sign?",
-                        "sentence_chinese": "你有注意到那個標誌嗎？"
+                        "id": "h2-6-u5-sv028",
+                        "vocab_id": "h2-6-u5-v028",
+                        "sentence": "Travel can change a person's perspective on life.",
+                        "sentence_chinese": "旅行可以改變一個人對人生的觀點。"
                     },
                     {
-                        "id": "m1-6-u5-sv029",
-                        "vocab_id": "m1-6-u5-v029",
-                        "sentence": "It takes effort to succeed.",
-                        "sentence_chinese": "成功需要努力。"
+                        "id": "h2-6-u5-sv029",
+                        "vocab_id": "h2-6-u5-v029",
+                        "sentence": "The city must tackle the problem of air pollution.",
+                        "sentence_chinese": "這座城市必須處理空氣污染的問題。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv030",
+                        "vocab_id": "h2-6-u5-v030",
+                        "sentence": "Curiosity is a key characteristic of successful learners.",
+                        "sentence_chinese": "好奇心是成功學習者的一項關鍵特徵。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv031",
+                        "vocab_id": "h2-6-u5-v031",
+                        "sentence": "Innovation often comes from people who push the boundaries.",
+                        "sentence_chinese": "創新經常來自那些突破界限的人。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv032",
+                        "vocab_id": "h2-6-u5-v032",
+                        "sentence": "The city is known for its artistic energy and street performances.",
+                        "sentence_chinese": "這座城市以其藝術氣息和街頭表演聞名。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv033",
+                        "vocab_id": "h2-6-u5-v033",
+                        "sentence": "After weeks of hard work, exhaustion began to affect the team.",
+                        "sentence_chinese": "在數週辛勤工作後，疲憊開始影響團隊。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv034",
+                        "vocab_id": "h2-6-u5-v034",
+                        "sentence": "The activist spoke clearly about the need for clean water.",
+                        "sentence_chinese": "那位倡議者清楚地談到乾淨用水的需求。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv035",
+                        "vocab_id": "h2-6-u5-v035",
+                        "sentence": "A teacher helped mediate the argument between the two students.",
+                        "sentence_chinese": "一位老師協助調解兩名學生之間的爭執。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv036",
+                        "vocab_id": "h2-6-u5-v036",
+                        "sentence": "The dispute was rooted in a simple misunderstanding.",
+                        "sentence_chinese": "這場糾紛根源於一個單純的誤會。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv037",
+                        "vocab_id": "h2-6-u5-v037",
+                        "sentence": "Prolonged stress can harm both body and mind.",
+                        "sentence_chinese": "長時間的壓力會傷害身心。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv038",
+                        "vocab_id": "h2-6-u5-v038",
+                        "sentence": "The course places emphasis on speaking and listening.",
+                        "sentence_chinese": "這門課強調口說與聽力。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv039",
+                        "vocab_id": "h2-6-u5-v039",
+                        "sentence": "The decision was based solely on the available evidence.",
+                        "sentence_chinese": "這項決定僅僅以現有證據為基礎。"
+                    },
+                    {
+                        "id": "h2-6-u5-sv040",
+                        "vocab_id": "h2-6-u5-v040",
+                        "sentence": "The village developed a sustainable plan for using water.",
+                        "sentence_chinese": "這個村莊制定了一項永續用水計畫。"
                     }
                 ],
                 "phrases": [
                     {
-                        "id": "m1-6-u5-sp001",
-                        "phrase_id": "m1-6-u5-p001",
-                        "sentence": "Hard work pays off in the end.",
-                        "sentence_chinese": "努力最終會有收穫的。"
+                        "id": "h2-6-u5-sp001",
+                        "phrase_id": "h2-6-u5-p001",
+                        "sentence": "The school changed its policy in responding to parents' concerns.",
+                        "sentence_chinese": "學校因應家長的擔憂而改變政策。"
                     },
                     {
-                        "id": "m1-6-u5-sp002",
-                        "phrase_id": "m1-6-u5-p002",
-                        "sentence": "The boys are jumping rope.",
-                        "sentence_chinese": "男孩們正在跳繩。"
+                        "id": "h2-6-u5-sp002",
+                        "phrase_id": "h2-6-u5-p002",
+                        "sentence": "Good teachers are responsive to students' different needs.",
+                        "sentence_chinese": "好老師會積極回應學生不同的需求。"
                     },
                     {
-                        "id": "m1-6-u5-sp003",
-                        "phrase_id": "m1-6-u5-p003",
-                        "sentence": "We can't use phones during the class.",
-                        "sentence_chinese": "我們上課期間不能使用手機。"
+                        "id": "h2-6-u5-sp003",
+                        "phrase_id": "h2-6-u5-p003",
+                        "sentence": "The festival offers an array of artistic performances.",
+                        "sentence_chinese": "這個節慶提供一系列藝術表演。"
                     },
                     {
-                        "id": "m1-6-u5-sp004",
-                        "phrase_id": "m1-6-u5-p004",
-                        "sentence": "Arthur is on the swimming team.",
-                        "sentence_chinese": "Arthur 在游泳隊。"
+                        "id": "h2-6-u5-sp004",
+                        "phrase_id": "h2-6-u5-p004",
+                        "sentence": "Her confidence is rooted in years of hard practice.",
+                        "sentence_chinese": "她的自信根源於多年的努力練習。"
                     },
                     {
-                        "id": "m1-6-u5-sp005",
-                        "phrase_id": "m1-6-u5-p005",
-                        "sentence": "You win again! You rock!",
-                        "sentence_chinese": "你們又贏了。你們好厲害呀！"
+                        "id": "h2-6-u5-sp005",
+                        "phrase_id": "h2-6-u5-p005",
+                        "sentence": "The narrative draws from the writer's childhood memories.",
+                        "sentence_chinese": "這個故事取材自作家的童年記憶。"
                     },
                     {
-                        "id": "m1-6-u5-sp006",
-                        "phrase_id": "m1-6-u5-p006",
-                        "sentence": "How often do you swim?",
-                        "sentence_chinese": "你多常游泳？"
+                        "id": "h2-6-u5-sp006",
+                        "phrase_id": "h2-6-u5-p006",
+                        "sentence": "Many English words derive from Latin.",
+                        "sentence_chinese": "許多英文單字源自拉丁文。"
                     },
                     {
-                        "id": "m1-6-u5-sp007",
-                        "phrase_id": "m1-6-u5-p007",
-                        "sentence": "The old man plays sports in the park on weekends.",
-                        "sentence_chinese": "那位老人每週末在公園運動。"
+                        "id": "h2-6-u5-sp007",
+                        "phrase_id": "h2-6-u5-p007",
+                        "sentence": "The movie is based on a true story.",
+                        "sentence_chinese": "這部電影以真實故事為基礎。"
                     },
                     {
-                        "id": "m1-6-u5-p008",
-                        "phrase_id": "m1-6-u5-p008",
-                        "sentence": "You can stay at my home for a week.",
-                        "sentence_chinese": "你可以住在我家一星期。"
+                        "id": "h2-6-u5-sp008",
+                        "phrase_id": "h2-6-u5-p008",
+                        "sentence": "The leader drew on her experience to resolve the dispute.",
+                        "sentence_chinese": "那位領導者憑藉她的經驗解決糾紛。"
                     },
                     {
-                        "id": "m1-6-u5-sp009",
-                        "phrase_id": "m1-6-u5-p009",
-                        "sentence": "I never go out at night.",
-                        "sentence_chinese": "我在晚上從不外出。"
+                        "id": "h2-6-u5-sp009",
+                        "phrase_id": "h2-6-u5-p009",
+                        "sentence": "The committee drew up a plan for sustainable development.",
+                        "sentence_chinese": "委員會制定了一項永續發展計畫。"
                     },
                     {
-                        "id": "m1-6-u5-sp010",
-                        "phrase_id": "m1-6-u5-p010",
-                        "sentence": "Her effort can pay off.",
-                        "sentence_chinese": "她的努力能得到回報。"
+                        "id": "h2-6-u5-sp010",
+                        "phrase_id": "h2-6-u5-p010",
+                        "sentence": "Great artists often push the boundaries of visual expression.",
+                        "sentence_chinese": "偉大的藝術家經常突破視覺表達的界限。"
                     },
                     {
-                        "id": "m1-6-u5-sp011",
-                        "phrase_id": "m1-6-u5-p011",
-                        "sentence": "Thank you for your help.",
-                        "sentence_chinese": "謝謝你的幫忙。"
+                        "id": "h2-6-u5-sp011",
+                        "phrase_id": "h2-6-u5-p011",
+                        "sentence": "The studio pushed the envelope with its new animation style.",
+                        "sentence_chinese": "那間工作室用新的動畫風格突破常規。"
                     },
                     {
-                        "id": "m1-6-u5-sp012",
-                        "phrase_id": "m1-6-u5-p012",
-                        "sentence": "Andy: Thank you a lot. Sam: No problem.",
-                        "sentence_chinese": "Andy: 非常感謝。 Sam: 不客氣。"
+                        "id": "h2-6-u5-sp012",
+                        "phrase_id": "h2-6-u5-p012",
+                        "sentence": "The athlete pushed the limits of human endurance.",
+                        "sentence_chinese": "那位運動員突破了人類耐力的極限。"
                     },
                     {
-                        "id": "m1-6-u5-sp013",
-                        "phrase_id": "m1-6-u5-p013",
-                        "sentence": "Mr. Wu is always on time.",
-                        "sentence_chinese": "吳先生總是準時。"
+                        "id": "h2-6-u5-sp013",
+                        "phrase_id": "h2-6-u5-p013",
+                        "sentence": "New technology can push the barriers of medical treatment.",
+                        "sentence_chinese": "新科技可以打破醫療治療的障礙。"
                     },
                     {
-                        "id": "m1-6-u5-sp014",
-                        "phrase_id": "m1-6-u5-p014",
-                        "sentence": "My father works hard from early morning to late evening.",
-                        "sentence_chinese": "我爸爸從清晨到夜晚都努力工作。"
+                        "id": "h2-6-u5-sp014",
+                        "phrase_id": "h2-6-u5-p014",
+                        "sentence": "We should not take clean water for granted.",
+                        "sentence_chinese": "我們不應該把乾淨的水視為理所當然。"
                     },
                     {
-                        "id": "m1-6-u5-sp015",
-                        "phrase_id": "m1-6-u5-p015",
-                        "sentence": "Some are doctors, and others are teachers.",
-                        "sentence_chinese": "有些是醫生，其餘那些是老師。"
+                        "id": "h2-6-u5-sp015",
+                        "phrase_id": "h2-6-u5-p015",
+                        "sentence": "Many viewers take it for granted that comedy is easy to make.",
+                        "sentence_chinese": "許多觀眾認為喜劇很容易製作是理所當然的。"
                     },
                     {
-                        "id": "m1-6-u5-sp016",
-                        "phrase_id": "m1-6-u5-p016",
-                        "sentence": "Be careful. Don't get hurt.",
-                        "sentence_chinese": "小心。別受傷了。"
+                        "id": "h2-6-u5-sp016",
+                        "phrase_id": "h2-6-u5-p016",
+                        "sentence": "Do not take success as a given before the work is finished.",
+                        "sentence_chinese": "在工作完成前，不要把成功視為既定事實。"
                     },
                     {
-                        "id": "m1-6-u5-sp017",
-                        "phrase_id": "m1-6-u5-p017",
-                        "sentence": "Never give up.",
-                        "sentence_chinese": "絕不要放棄。"
+                        "id": "h2-6-u5-sp017",
+                        "phrase_id": "h2-6-u5-p017",
+                        "sentence": "When the argument grew louder, a teacher stepped in.",
+                        "sentence_chinese": "當爭吵變得更大聲時，一位老師介入了。"
                     },
                     {
-                        "id": "m1-6-u5-sp018",
-                        "phrase_id": "m1-6-u5-p018",
-                        "sentence": "Sally: Are you sick? Tina: No. I'm OK.",
-                        "sentence_chinese": "Sally: 妳生病了嗎？ Tina: 不。我很好。"
-                    },
-                    {
-                        "id": "m1-6-u5-sp019",
-                        "phrase_id": "m1-6-u5-p019",
-                        "sentence": "The next day, he gets up early.",
-                        "sentence_chinese": "隔天，他早早起床到。"
-                    },
-                    {
-                        "id": "m1-6-u5-sp020",
-                        "phrase_id": "m1-6-u5-p020",
-                        "sentence": "My grandfather cares about our health.",
-                        "sentence_chinese": "我祖父關心我們的健康。"
-                    },
-                    {
-                        "id": "m1-6-u5-sp021",
-                        "phrase_id": "m1-6-u5-p021",
-                        "sentence": "Let's cheer for their winning.",
-                        "sentence_chinese": "咱們為他們的勝利喝采。"
+                        "id": "h2-6-u5-sp018",
+                        "phrase_id": "h2-6-u5-p018",
+                        "sentence": "She stepped into the role of team leader after the manager left.",
+                        "sentence_chinese": "經理離開後，她接手擔任團隊領導者。"
                     }
                 ],
                 "grammar": [
                     {
-                        "id": "m1-6-u5-sg001",
-                        "sentence": "I always finish my homework on time.",
-                        "sentence_chinese": "我總是準時完成我的作業。"
+                        "id": "h2-6-u5-sg001",
+                        "sentence": "The museum changed its display in responding to viewers' feedback.",
+                        "sentence_chinese": "博物館因應觀眾回饋而改變展示。"
                     },
                     {
-                        "id": "m1-6-u5-sg002",
-                        "sentence": "The senior high school students often train after school.",
-                        "sentence_chinese": "那些高中生時常在放學後訓練。"
+                        "id": "h2-6-u5-sg002",
+                        "sentence": "A successful teacher is responsive to students' cognitive needs.",
+                        "sentence_chinese": "成功的老師會積極回應學生的認知需求。"
                     },
                     {
-                        "id": "m1-6-u5-sg003",
-                        "sentence": "The great athlete never gives up.",
-                        "sentence_chinese": "那位偉大的運動員從不放棄。"
+                        "id": "h2-6-u5-sg003",
+                        "sentence": "The course offers an array of visual examples.",
+                        "sentence_chinese": "這門課提供一系列視覺範例。"
                     },
                     {
-                        "id": "m1-6-u5-sg004",
-                        "sentence": "Do you sometimes play sports on weekends?",
-                        "sentence_chinese": "你有時候會在週末運動嗎？"
+                        "id": "h2-6-u5-sg004",
+                        "sentence": "The dispute was rooted in a lack of empathy.",
+                        "sentence_chinese": "這場糾紛根源於缺乏同理心。"
                     },
                     {
-                        "id": "m1-6-u5-sg005",
-                        "sentence": "How often do you jump rope?",
-                        "sentence_chinese": "你多久跳繩一次？"
+                        "id": "h2-6-u5-sg005",
+                        "sentence": "The director drew from local history to create the narrative.",
+                        "sentence_chinese": "導演取材自地方歷史來創作這個故事。"
                     },
                     {
-                        "id": "m1-6-u5-sg006",
-                        "sentence": "We practice the tug of war twice a week.",
-                        "sentence_chinese": "我們一週練習兩次拔河。"
+                        "id": "h2-6-u5-sg006",
+                        "sentence": "Several technical words derive from ancient Greek.",
+                        "sentence_chinese": "幾個技術用語源自古希臘文。"
                     },
                     {
-                        "id": "m1-6-u5-sg007",
-                        "sentence": "The reporter usually asks a lot of questions.",
-                        "sentence_chinese": "那位記者通常會問很多問題。"
+                        "id": "h2-6-u5-sg007",
+                        "sentence": "The comedy is based on the writer's real experience.",
+                        "sentence_chinese": "這部喜劇以作家的真實經驗為基礎。"
                     },
                     {
-                        "id": "m1-6-u5-sg008",
-                        "sentence": "My brother is seldom sick.",
-                        "sentence_chinese": "我哥哥很少生病。"
+                        "id": "h2-6-u5-sg008",
+                        "sentence": "The activist drew on scientific evidence to support her speech.",
+                        "sentence_chinese": "那位倡議者憑藉科學證據來支持她的演說。"
                     },
                     {
-                        "id": "m1-6-u5-sg009",
-                        "sentence": "He seldom gets hurt during the game.",
-                        "sentence_chinese": "他在比賽期間很少受傷。"
+                        "id": "h2-6-u5-sg009",
+                        "sentence": "The council drew up a sustainable plan for the city.",
+                        "sentence_chinese": "市議會為這座城市制定了一項永續計畫。"
                     },
                     {
-                        "id": "m1-6-u5-sg010",
-                        "sentence": "They cheer for the team every time.",
-                        "sentence_chinese": "他們每次都為隊伍歡呼。"
+                        "id": "h2-6-u5-sg010",
+                        "sentence": "The artist pushed the boundaries of modern fantasy.",
+                        "sentence_chinese": "那位藝術家突破了現代奇幻作品的界限。"
                     },
                     {
-                        "id": "m1-6-u5-sg011",
-                        "sentence": "How often does the coach train the athletes?",
-                        "sentence_chinese": "教練多久訓練這些運動員一次？"
+                        "id": "h2-6-u5-sg011",
+                        "sentence": "The animation team pushed the envelope with subtle visual effects.",
+                        "sentence_chinese": "動畫團隊用細微的視覺效果突破常規。"
                     },
                     {
-                        "id": "m1-6-u5-sg012",
-                        "sentence": "We visit our grandparents every two months.",
-                        "sentence_chinese": "我們每隔兩個月拜訪祖父母。"
+                        "id": "h2-6-u5-sg012",
+                        "sentence": "The runner pushed the limits despite his exhaustion.",
+                        "sentence_chinese": "那位跑者儘管疲憊，仍突破極限。"
                     },
                     {
-                        "id": "m1-6-u5-sg013",
-                        "sentence": "The swimming team always practices in the morning.",
-                        "sentence_chinese": "游泳隊總是在早上練習。"
+                        "id": "h2-6-u5-sg013",
+                        "sentence": "The new law pushed the barriers to equal education.",
+                        "sentence_chinese": "新法律打破了平等教育的障礙。"
                     },
                     {
-                        "id": "m1-6-u5-sg014",
-                        "sentence": "She never goes to bed late.",
-                        "sentence_chinese": "她從不晚睡。"
+                        "id": "h2-6-u5-sg014",
+                        "sentence": "We should not take animal intelligence for granted.",
+                        "sentence_chinese": "我們不應該把動物智慧視為理所當然。"
                     },
                     {
-                        "id": "m1-6-u5-sg015",
-                        "sentence": "A: Do you usually swim at night? B: No, I seldom do.",
-                        "sentence_chinese": "A: 你通常在晚上游泳嗎？ B: 不，我很少這麼做。"
+                        "id": "h2-6-u5-sg015",
+                        "sentence": "Many people take it for granted that machines cannot show empathy.",
+                        "sentence_chinese": "許多人認為機器不可能展現同理心是理所當然的。"
                     },
                     {
-                        "id": "m1-6-u5-sg016",
-                        "sentence": "Does the student often ask another question?",
-                        "sentence_chinese": "這位學生時常問另一個問題嗎？"
+                        "id": "h2-6-u5-sg016",
+                        "sentence": "Scientists should not take a theory as a given without evidence.",
+                        "sentence_chinese": "科學家不應該在沒有證據的情況下把理論視為既定事實。"
                     },
                     {
-                        "id": "m1-6-u5-sg017",
-                        "sentence": "He sometimes forgets his books.",
-                        "sentence_chinese": "他有時候會忘記帶書。"
+                        "id": "h2-6-u5-sg017",
+                        "sentence": "The teacher stepped in to mediate the dispute.",
+                        "sentence_chinese": "老師介入調解這場糾紛。"
                     },
                     {
-                        "id": "m1-6-u5-sg018",
-                        "sentence": "They win the game three times a year.",
-                        "sentence_chinese": "他們一年贏得三次比賽。"
+                        "id": "h2-6-u5-sg018",
+                        "sentence": "She stepped into managing the project during a difficult period.",
+                        "sentence_chinese": "她在困難時期接手管理這項專案。"
                     },
                     {
-                        "id": "m1-6-u5-sg019",
-                        "sentence": "I brush my teeth twice a day.",
-                        "sentence_chinese": "我一天刷兩次牙。"
+                        "id": "h2-6-u5-sg019",
+                        "sentence": "The design team was responsive to criticism from early viewers.",
+                        "sentence_chinese": "設計團隊積極回應早期觀眾的批評。"
                     },
                     {
-                        "id": "m1-6-u5-sg020",
-                        "sentence": "How often do you wash the dog?",
-                        "sentence_chinese": "你多久洗一次狗？"
+                        "id": "h2-6-u5-sg020",
+                        "sentence": "The film's signature style is rooted in traditional theater.",
+                        "sentence_chinese": "這部電影的標誌性風格根源於傳統劇場。"
                     },
                     {
-                        "id": "m1-6-u5-sg021",
-                        "sentence": "You can stay at my home for a week.",
-                        "sentence_chinese": "你可以住在我家一星期。"
+                        "id": "h2-6-u5-sg021",
+                        "sentence": "The novelist drew upon her memories of prolonged illness.",
+                        "sentence_chinese": "小說家憑藉她長期病痛的回憶。"
                     },
                     {
-                        "id": "m1-6-u5-sg022",
-                        "sentence": "He cares about his grades and usually studies hard.",
-                        "sentence_chinese": "他關心他的成績且通常很認真讀書。"
+                        "id": "h2-6-u5-sg022",
+                        "sentence": "The company drew up rules in responding to safety concerns.",
+                        "sentence_chinese": "公司因應安全疑慮而制定規則。"
                     },
                     {
-                        "id": "m1-6-u5-sg023",
-                        "sentence": "The old man plays sports in the park every morning.",
-                        "sentence_chinese": "那位老人每天早上在公園運動。"
+                        "id": "h2-6-u5-sg023",
+                        "sentence": "The rival company pushed the limits of mechanical innovation.",
+                        "sentence_chinese": "那家競爭公司突破了機械創新的極限。"
                     },
                     {
-                        "id": "m1-6-u5-sg024",
-                        "sentence": "I visit my friends once a month.",
-                        "sentence_chinese": "我一個月拜訪朋友一次。"
+                        "id": "h2-6-u5-sg024",
+                        "sentence": "The story portrays mourning from a child's perspective.",
+                        "sentence_chinese": "這個故事從孩子的視角描繪哀悼。"
                     },
                     {
-                        "id": "m1-6-u5-sg025",
-                        "sentence": "Hard work usually pays off in the end.",
-                        "sentence_chinese": "努力通常最終會得到回報。"
+                        "id": "h2-6-u5-sg025",
+                        "sentence": "The policy was based solely on economic data.",
+                        "sentence_chinese": "這項政策僅僅以經濟數據為基礎。"
                     },
                     {
-                        "id": "m1-6-u5-sg026",
-                        "sentence": "Arthur is on the swimming team, and he swims every day.",
-                        "sentence_chinese": "Arthur在游泳隊，而且他每天游泳。"
+                        "id": "h2-6-u5-sg026",
+                        "sentence": "A good mediator draws on patience and empathy.",
+                        "sentence_chinese": "好的調解者憑藉耐心與同理心。"
                     },
                     {
-                        "id": "m1-6-u5-sg027",
-                        "sentence": "The boys jump rope in the gym every weekend.",
-                        "sentence_chinese": "男孩們每週末在體育館跳繩。"
+                        "id": "h2-6-u5-sg027",
+                        "sentence": "The report highlights an array of sustainable solutions.",
+                        "sentence_chinese": "這份報告凸顯了一系列永續解方。"
                     },
                     {
-                        "id": "m1-6-u5-sg028",
-                        "sentence": "My father works hard from early morning to late evening.",
-                        "sentence_chinese": "我爸爸從早到晚努力工作。"
+                        "id": "h2-6-u5-sg028",
+                        "sentence": "The artist did not take success as a given.",
+                        "sentence_chinese": "那位藝術家沒有把成功視為既定事實。"
                     },
                     {
-                        "id": "m1-6-u5-sg029",
-                        "sentence": "You rock! You always win the trophy.",
-                        "sentence_chinese": "你好厲害！你總是贏得獎盃。"
+                        "id": "h2-6-u5-sg029",
+                        "sentence": "Parents stepped in when the argument became too serious.",
+                        "sentence_chinese": "當爭論變得太嚴重時，家長介入了。"
                     },
                     {
-                        "id": "m1-6-u5-sg030",
-                        "sentence": "He never notices the sign on the wall.",
-                        "sentence_chinese": "他從未注意到牆上的標誌。"
+                        "id": "h2-6-u5-sg030",
+                        "sentence": "The new leader stepped into a role full of difficult decisions.",
+                        "sentence_chinese": "新領導者接手了一個充滿困難決策的角色。"
                     }
                 ]
             }
